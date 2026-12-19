@@ -1,0 +1,305 @@
+
+/* ================================
+   REPORTS MAIN LAYOUT
+================================ */
+
+.reports-main {
+    -fx-background-color: rgba(248, 245, 239, 0.94);
+    -fx-background-radius: 18px;
+    -fx-padding: 25px;
+    -fx-spacing: 20px;
+    -fx-alignment: TOP-LEFT;
+}
+
+.reports-title {
+    -fx-text-fill: #123D32;
+    -fx-font-family: "Arial";
+    -fx-font-size: 25px;
+    -fx-font-weight: bold;
+}
+
+.reports-subtitle {
+    -fx-text-fill: #64766D;
+    -fx-font-family: "Arial";
+    -fx-font-size: 13px;
+}
+
+.reports-section-title {
+    -fx-text-fill: #123D32;
+    -fx-font-family: "Arial";
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+
+/* ================================
+   SIDEBAR
+================================ */
+
+.sidebar {
+    -fx-background-color: #123D32;
+    -fx-padding: 12px;
+    -fx-spacing: 7px;
+    -fx-alignment: TOP_CENTER;
+}
+
+.sidebar-title {
+    -fx-text-fill: #F8F5EF;
+    -fx-font-family: "Georgia";
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+}
+
+.sidebar-button {
+    -fx-background-color: #1C493D;
+    -fx-text-fill: #F8F5EF;
+    -fx-font-family: "Arial";
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 8px 18px;
+    -fx-background-radius: 10px;
+    -fx-border-color: #356354;
+    -fx-border-radius: 10px;
+    -fx-cursor: hand;
+}
+
+.sidebar-button:hover {
+    -fx-background-color: #285747;
+    -fx-text-fill: #C6A15B;
+    -fx-border-color: #C6A15B;
+}
+
+.sidebar-active {
+    -fx-background-color: #C6A15B;
+    -fx-text-fill: #123D32;
+    -fx-font-family: "Arial";
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 8px 18px;
+    -fx-background-radius: 10px;
+}
+
+.logout-button {
+    -fx-background-color: #8B3A3A;
+    -fx-text-fill: #F8F5EF;
+    -fx-font-family: "Arial";
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 8px 18px;
+    -fx-background-radius: 10px;
+    -fx-cursor: hand;
+}
+
+/* ================================
+   SUMMARY CARDS
+================================ */
+
+.inventory-summary-card {
+    -fx-background-color: rgba(248,245,239,0.96);
+    -fx-background-radius: 12px;
+    -fx-border-color: #D8C9A8;
+    -fx-border-radius: 12px;
+    -fx-padding: 15px;
+    -fx-spacing: 10px;
+}
+
+.inventory-card-title {
+    -fx-text-fill: #64766D;
+    -fx-font-family: "Arial";
+    -fx-font-size: 14px;
+}
+
+.inventory-card-value {
+    -fx-text-fill: #123D32;
+    -fx-font-family: "Arial";
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+}
+
+/* ================================
+   SEARCH AND FILTERS
+================================ */
+
+.inventory-search-field,
+.reports-main .text-field {
+    -fx-background-color: white;
+    -fx-text-fill: #123D32;
+    -fx-font-family: "Arial";
+    -fx-font-size: 13px;
+    -fx-padding: 9px 10px;
+    -fx-background-radius: 8px;
+    -fx-border-color: #D8D0C2;
+    -fx-border-radius: 8px;
+}
+
+.reports-main .combo-box,
+.reports-main .date-picker {
+    -fx-background-color: white;
+    -fx-border-color: #D8D0C2;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-font-family: "Arial";
+    -fx-font-size: 13px;
+}
+
+.reports-main .text-field:focused,
+.reports-main .combo-box:focused,
+.reports-main .date-picker:focused {
+    -fx-border-color: #C6A15B;
+}
+
+/* ================================
+   BUTTONS
+================================ */
+
+.dashboard-button,
+.search-button,
+.add-product-button {
+    -fx-background-color: #123D32;
+    -fx-text-fill: #F8F5EF;
+    -fx-font-family: "Arial";
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 9px;
+    -fx-padding: 9px 16px;
+    -fx-cursor: hand;
+}
+
+.dashboard-button:hover,
+.search-button:hover,
+.add-product-button:hover {
+    -fx-background-color: #1C5948;
+}
+
+.reports-main .button {
+    -fx-cursor: hand;
+}
+
+/* ================================
+   CHART CARDS
+================================ */
+
+.report-chart-card {
+    -fx-background-color: rgba(248,245,239,0.97);
+    -fx-background-radius: 12px;
+    -fx-border-color: #D8C9A8;
+    -fx-border-radius: 12px;
+    -fx-padding: 12px;
+    -fx-spacing: 10px;
+}
+
+.chart-title {
+    -fx-text-fill: #123D32;
+    -fx-font-family: "Arial";
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+}
+
+.chart {
+    -fx-padding: 8px;
+}
+
+.chart-plot-background {
+    -fx-background-color: transparent;
+}
+
+.chart-vertical-grid-lines,
+.chart-horizontal-grid-lines {
+    -fx-stroke: #E5DED0;
+}
+
+.axis {
+    -fx-tick-label-fill: #64766D;
+    -fx-font-family: "Arial";
+    -fx-font-size: 11px;
+}
+
+.axis-label {
+    -fx-text-fill: #52635A;
+    -fx-font-family: "Arial";
+    -fx-font-size: 12px;
+}
+
+.chart-legend {
+    -fx-background-color: transparent;
+}
+
+.chart-legend-item {
+    -fx-text-fill: #52635A;
+    -fx-font-family: "Arial";
+    -fx-font-size: 11px;
+}
+
+/* ================================
+   REPORT TABLE
+================================ */
+
+.inventory-table {
+    -fx-background-color: white;
+    -fx-background-radius: 12px;
+    -fx-border-color: #E5DED0;
+    -fx-border-radius: 12px;
+}
+
+.inventory-table .column-header-background {
+    -fx-background-color: #E9E1D3;
+    -fx-background-radius: 10px 10px 0 0;
+}
+
+.inventory-table .column-header {
+    -fx-background-color: #E9E1D3;
+    -fx-border-color: #D8D0C2;
+}
+
+.inventory-table .column-header .label {
+    -fx-text-fill: #123D32;
+    -fx-font-family: "Arial";
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+.inventory-table .table-cell {
+    -fx-text-fill: #35483F;
+    -fx-font-family: "Arial";
+    -fx-font-size: 12px;
+    -fx-padding: 9px;
+}
+
+.inventory-table .table-row-cell {
+    -fx-background-color: white;
+    -fx-border-color: transparent transparent #EEE8DE transparent;
+}
+
+.inventory-table .table-row-cell:selected {
+    -fx-background-color: #E8E1D3;
+}
+
+/* ================================
+   FOOTER / PAGINATION
+================================ */
+
+.inventory-footer-label {
+    -fx-text-fill: #ffffff;
+    -fx-font-family: "Arial";
+    -fx-font-size: 13px;
+}
+
+.pagination-button {
+    -fx-background-color: white;
+    -fx-text-fill: #123D32;
+    -fx-border-color: #D8D0C2;
+    -fx-border-radius: 7px;
+    -fx-background-radius: 7px;
+    -fx-font-family: "Arial";
+    -fx-font-size: 12px;
+}
+
+.pagination-current {
+    -fx-background-color: #123D32;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 7px;
+}
+

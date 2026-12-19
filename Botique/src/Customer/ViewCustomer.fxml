@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane prefHeight="600.0" prefWidth="550.0"
+            stylesheets="@customer.css"
+            xmlns="http://javafx.com/javafx/26"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="Customer.CustomerController">
+
+    <children>
+
+        <VBox spacing="15.0"
+              styleClass="add-customer-main"
+              AnchorPane.topAnchor="25.0"
+              AnchorPane.bottomAnchor="25.0"
+              AnchorPane.leftAnchor="25.0"
+              AnchorPane.rightAnchor="25.0">
+
+            <padding>
+                <Insets top="25.0" bottom="25.0"
+                        left="30.0" right="30.0"/>
+            </padding>
+
+            <children>
+
+                <Label styleClass="popup-title"
+                       text="View Customer Details"/>
+
+                <Label styleClass="form-label"
+                       text="Customer ID"/>
+
+                <Label fx:id="viewCustomerIdLabel"
+                       text="--"/>
+
+                <Label styleClass="form-label"
+                       text="Customer Name"/>
+
+                <Label fx:id="viewCustomerNameLabel"
+                       text="--"/>
+
+                <Label styleClass="form-label"
+                       text="Phone Number"/>
+
+                <Label fx:id="viewPhoneLabel"
+                       text="--"/>
+
+                <Label styleClass="form-label"
+                       text="Email"/>
+
+                <Label fx:id="viewEmailLabel"
+                       text="--"/>
+
+                <Label styleClass="form-label"
+                       text="Address"/>
+
+                <TextArea fx:id="viewAddressArea"
+                          editable="false"
+                          prefHeight="120.0"
+                          wrapText="true"
+                          styleClass="form-address"/>
+
+                <HBox alignment="CENTER">
+                    <children>
+                        <Button mnemonicParsing="false"
+                                onAction="#handleCancel"
+                                prefHeight="42.0"
+                                prefWidth="120.0"
+                                styleClass="cancel-button"
+                                text="Close"/>
+                    </children>
+                </HBox>
+
+            </children>
+        </VBox>
+
+    </children>
+</AnchorPane>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.Hyperlink?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="200.0" prefWidth="200.0" stylesheets="@login.css" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="botique.FXMLDocumentController">
+   <children>
+      <AnchorPane minHeight="-Infinity" minWidth="-Infinity" prefHeight="760.0" prefWidth="1360.0">
+         <children>
+            <ImageView fitHeight="760.0" fitWidth="1360.0" layoutX="-36.0" layoutY="4.0" pickOnBounds="true" preserveRatio="true" AnchorPane.leftAnchor="0.0" AnchorPane.topAnchor="0.0">
+               <image>
+                  <Image url="@AvanthiAadhi_Boutique_Background_1360x760.png" />
+               </image>
+            </ImageView>
+            <VBox layoutX="430.0" layoutY="260.0" prefHeight="420.0" prefWidth="500.0" style="-fx-background-color: rgba(248, 245, 239, 0.96); -fx-background-radius: 22; -fx-border-color: #C6A15B; -fx-border-width: 2; -fx-border-radius: 22; -fx-border-radius: 28; -fx-spacing: 16; -fx-alignment: CENTER; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 18, 0.15, 0, 5);" styleClass="welcome-card" stylesheets="@login.css">
+               <children>
+                  <Label styleClass="welcome-title" text="Welcome Back" textAlignment="CENTER" textFill="#123d32">
+                     <font>
+                        <Font name="Georgia Bold" size="30.0" />
+                     </font>
+                  </Label>
+                  <Label styleClass="welcome-subtitle" text="Sign in to continue" textAlignment="CENTER" textFill="#80643b">
+                     <font>
+                        <Font size="17.0" />
+                     </font>
+                  </Label>
+                  <TextField fx:id="usernameField" prefHeight="42.0" prefWidth="350.0" promptText="Enter Username" style="-fx-font-size: 20;" styleClass="login-field">
+                     <font>
+                        <Font size="6.0" />
+                     </font>
+                  </TextField>
+                  <PasswordField fx:id="passwordField" prefHeight="42.0" prefWidth="350.0" promptText="Enter Password" style="-fx-font-size: 20;" styleClass="login-field">
+                     <font>
+                        <Font size="1.0" />
+                     </font>
+                  </PasswordField>
+                  <HBox prefHeight="50.0" prefWidth="350.0" spacing="180.0">
+                     <children>
+                        <CheckBox fx:id="rememberCheckBox" mnemonicParsing="false" styleClass="check-label" text="Remember Me" textFill="#123d32">
+                           <font>
+                              <Font size="15.0" />
+                           </font>
+                        </CheckBox>
+                        <Hyperlink fx:id="forgotPasswordLink" onAction="#handleForgotPassword" styleClass="forgot-password" text="Forgot Password?" textFill="#80643b">
+                           <font>
+                              <Font size="15.0" />
+                           </font>
+                        </Hyperlink>
+                     </children>
+                  </HBox>
+                  <Button fx:id="loginButton" mnemonicParsing="false" onAction="#handleLogin" prefHeight="45.0" prefWidth="350.0" styleClass="login-button" text="Login">
+                     <font>
+                        <Font size="18.0" />
+                     </font>
+                  </Button>
+               </children>
+            </VBox>
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>

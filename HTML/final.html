@@ -1,0 +1,234 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My First Animation Website</title>
+
+    <style>
+
+        /* BASIC CSS */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(120deg, #dbeafe, #ede9fe);
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        /* NAVBAR */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 8%;
+            background-color: white;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+            color: #4f46e5;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 25px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #333;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #4f46e5;
+        }
+
+        /* MAIN SECTION */
+        .container {
+            min-height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 30px;
+        }
+
+        h1 {
+            font-size: 45px;
+            color: #312e81;
+
+            animation: fadeIn 2s ease;
+        }
+
+        p {
+            font-size: 18px;
+            color: #555;
+            margin-top: 20px;
+
+            animation: slideUp 2s ease;
+        }
+
+        /* BUTTON */
+        button {
+            margin-top: 30px;
+            padding: 14px 30px;
+            border: none;
+            border-radius: 25px;
+            background-color: #4f46e5;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background-color: #312e81;
+            transform: scale(1.1);
+        }
+
+        /* BOUNCING BALL */
+        .ball {
+            width: 80px;
+            height: 80px;
+            background-color: #f97316;
+            border-radius: 50%;
+            margin-top: 50px;
+
+            animation: bounce 1s infinite alternate;
+        }
+
+        /* FLOATING CIRCLE */
+        .circle {
+            width: 40px;
+            height: 40px;
+            background-color: #a78bfa;
+            border-radius: 50%;
+
+            position: absolute;
+            top: 30%;
+            left: 10%;
+
+            animation: float 3s infinite alternate;
+        }
+
+        /* ANIMATIONS */
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(-40px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes bounce {
+            from {
+                transform: translateY(0);
+            }
+
+            to {
+                transform: translateY(-100px);
+            }
+        }
+
+        @keyframes float {
+            from {
+                transform: translateY(0);
+            }
+
+            to {
+                transform: translateY(80px);
+            }
+        }
+
+        /* MOBILE RESPONSIVE */
+        @media (max-width: 600px) {
+
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .nav-links {
+                gap: 15px;
+            }
+
+            h1 {
+                font-size: 30px;
+            }
+
+            p {
+                font-size: 15px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+
+        <div class="logo">MyWebsite</div>
+
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+
+    </nav>
+
+    <!-- FLOATING CIRCLE -->
+    <div class="circle"></div>
+
+    <!-- MAIN CONTENT -->
+    <div class="container">
+
+        <h1>Welcome to My Website!</h1>
+
+        <p>
+            This is my first webpage using HTML,
+            CSS and CSS Animation.
+        </p>
+
+        <button>Explore More</button>
+
+        <!-- BOUNCING BALL -->
+        <div class="ball"></div>
+
+    </div>
+
+</body>
+</html>

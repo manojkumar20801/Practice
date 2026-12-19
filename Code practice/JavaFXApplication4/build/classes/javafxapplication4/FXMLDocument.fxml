@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane id="AnchorPane" prefHeight="750.0" prefWidth="1360.0" style="-fx-background-color: GREY;" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/26" fx:controller="javafxapplication4.FXMLDocumentController">
+   <children>
+      <VBox alignment="CENTER" layoutY="-2.0" prefHeight="750.0" prefWidth="300.0" spacing="50.0" style="-fx-background-color: BLACK;">
+         <children>
+            <Button mnemonicParsing="false" prefHeight="25.0" prefWidth="129.0" text="DASH" />
+            <Button mnemonicParsing="false" prefHeight="25.0" prefWidth="136.0" text="PRODUCT" />
+            <Button mnemonicParsing="false" prefHeight="25.0" prefWidth="141.0" text="REPORT" />
+            <Button contentDisplay="CENTER" mnemonicParsing="false" prefHeight="25.0" prefWidth="155.0" text="EXIT" />
+         </children>
+      </VBox>
+   </children>
+</AnchorPane>

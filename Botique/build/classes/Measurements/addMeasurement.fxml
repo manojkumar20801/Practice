@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.ColumnConstraints?>
+
+<VBox prefHeight="740.0"
+      prefWidth="650.0"
+      spacing="16.0"
+      styleClass="add-measurement-main"
+      stylesheets="@measurements.css"
+      xmlns="http://javafx.com/javafx/26"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="Measurements.MeasurementsController">
+
+    <padding>
+        <Insets top="25.0" right="28.0"
+                bottom="25.0" left="28.0"/>
+    </padding>
+
+    <children>
+
+        <Label text="Add New Measurement"
+               styleClass="popup-title"/>
+
+        <Label text="Enter customer body measurements (cm)"
+               styleClass="measurement-subtitle"/>
+
+        <GridPane hgap="20.0"
+                  vgap="12.0"
+                  styleClass="measurement-form-grid">
+
+            <columnConstraints>
+                <ColumnConstraints percentWidth="50.0"/>
+                <ColumnConstraints percentWidth="50.0"/>
+            </columnConstraints>
+
+            <children>
+
+                <VBox spacing="7.0"
+                      GridPane.columnIndex="0"
+                      GridPane.rowIndex="0">
+                    <children>
+                        <Label text="Search Customer"
+                               styleClass="form-label"/>
+
+                        <TextField fx:id="customerSearchField"
+                                   promptText="Name or phone number"
+                                   styleClass="form-field"/>
+
+                        <ListView fx:id="customerResultsList"
+                                  prefHeight="105.0"
+                                  minHeight="80.0"
+                                  maxHeight="110.0"
+                                  visible="false"
+                                  managed="false"
+                                  styleClass="customer-results-list"/>
+
+                        <Label text="Selected Customer"
+                               styleClass="form-label"/>
+
+                        <Label fx:id="selectedCustomerLabel"
+                               text="No customer selected"
+                               wrapText="true"
+                               styleClass="measurement-subtitle"/>
+                    </children>
+                </VBox>
+
+                <VBox spacing="7.0"
+                      GridPane.columnIndex="1"
+                      GridPane.rowIndex="0">
+                    <children>
+                        <Label text="Measurement Date"
+                               styleClass="form-label"/>
+                        <DatePicker fx:id="measurementDate"
+                                    maxWidth="Infinity"
+                                    promptText="Select date"
+                                    styleClass="form-field"/>
+                    </children>
+                </VBox>
+
+                <VBox spacing="7.0"
+                      GridPane.columnIndex="0"
+                      GridPane.rowIndex="1">
+                    <children>
+                        <Label text="Bust (cm)" styleClass="form-label"/>
+                        <TextField fx:id="bustField"
+                                   promptText="Enter bust measurement"
+                                   styleClass="form-field"/>
+                    </children>
+                </VBox>
+
+                <VBox spacing="7.0"
+                      GridPane.columnIndex="1"
+                      GridPane.rowIndex="1">
+                    <children>
+                        <Label text="Waist (cm)" styleClass="form-label"/>
+                        <TextField fx:id="waistField"
+                                   promptText="Enter waist measurement"
+                                   styleClass="form-field"/>
+                    </children>
+                </VBox>
+
+                <VBox spacing="7.0"
+                      GridPane.columnIndex="0"
+                      GridPane.rowIndex="2">
+                    <children>
+                        <Label text="Hip (cm)" styleClass="form-label"/>
+                        <TextField fx:id="hipField"
+                                   promptText="Enter hip measurement"
+                                   styleClass="form-field"/>
+                    </children>
+                </VBox>
+
+                <VBox spacing="7.0"
+                      GridPane.columnIndex="1"
+                      GridPane.rowIndex="2">
+                    <children>
+                        <Label text="Shoulder (cm)" styleClass="form-label"/>
+                        <TextField fx:id="shoulderField"
+                                   promptText="Enter shoulder measurement"
+                                   styleClass="form-field"/>
+                    </children>
+                </VBox>
+
+                <VBox spacing="7.0"
+                      GridPane.columnIndex="0"
+                      GridPane.rowIndex="3">
+                    <children>
+                        <Label text="Sleeve (cm)" styleClass="form-label"/>
+                        <TextField fx:id="sleeveField"
+                                   promptText="Enter sleeve measurement"
+                                   styleClass="form-field"/>
+                    </children>
+                </VBox>
+
+                <VBox spacing="7.0"
+                      GridPane.columnIndex="1"
+                      GridPane.rowIndex="3">
+                    <children>
+                        <Label text="Armhole (cm)" styleClass="form-label"/>
+                        <TextField fx:id="armholeField"
+                                   promptText="Enter armhole measurement"
+                                   styleClass="form-field"/>
+                    </children>
+                </VBox>
+
+                <VBox spacing="7.0"
+                      GridPane.columnIndex="0"
+                      GridPane.rowIndex="4">
+                    <children>
+                        <Label text="Neck (cm)" styleClass="form-label"/>
+                        <TextField fx:id="neckField"
+                                   promptText="Enter neck measurement"
+                                   styleClass="form-field"/>
+                    </children>
+                </VBox>
+
+                <VBox spacing="7.0"
+                      GridPane.columnIndex="1"
+                      GridPane.rowIndex="4">
+                    <children>
+                        <Label text="Length (cm)" styleClass="form-label"/>
+                        <TextField fx:id="lengthField"
+                                   promptText="Enter length measurement"
+                                   styleClass="form-field"/>
+                    </children>
+                </VBox>
+
+            </children>
+        </GridPane>
+
+        <VBox spacing="7.0">
+            <children>
+                <Label text="Additional Notes"
+                       styleClass="form-label"/>
+
+                <TextArea fx:id="measurementNotes"
+                          prefHeight="85.0"
+                          promptText="Enter additional measurement details..."
+                          wrapText="true"
+                          styleClass="form-address"/>
+            </children>
+        </VBox>
+
+        <HBox alignment="CENTER_RIGHT" spacing="15.0">
+            <children>
+
+                <Button fx:id="cancelButton"
+                        mnemonicParsing="false"
+                        onAction="#handleCancel"
+                        prefHeight="43.0"
+                        text="Cancel"
+                        styleClass="cancel-button"/>
+
+                <Button fx:id="saveButton"
+                        mnemonicParsing="false"
+                        onAction="#handleSaveMeasurement"
+                        prefHeight="43.0"
+                        text="Save Measurement"
+                        styleClass="save-measurement-button"/>
+
+            </children>
+        </HBox>
+
+    </children>
+</VBox>

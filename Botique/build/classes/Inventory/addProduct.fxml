@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.net.URL?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns="http://javafx.com/javafx/26"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="Inventory.InventoryController"
+      prefHeight="700.0"
+      prefWidth="650.0"
+      spacing="15.0"
+      styleClass="add-product-main">
+
+    <stylesheets>
+        <URL value="@inventory.css"/>
+    </stylesheets>
+
+    <padding>
+        <Insets top="25.0" right="30.0"
+                bottom="25.0" left="30.0"/>
+    </padding>
+
+    <!-- HEADER -->
+
+    <Label text="Add New Product"
+           styleClass="product-popup-title"/>
+
+    <Label text="Enter product information to add it to inventory"
+           styleClass="product-popup-subtitle"/>
+
+    <!-- PRODUCT FORM -->
+
+    <Label text="Product Information"
+           styleClass="product-section-title"/>
+
+    <GridPane hgap="18.0" vgap="15.0"
+              styleClass="product-form-grid">
+
+        <columnConstraints>
+            <ColumnConstraints percentWidth="50.0"/>
+            <ColumnConstraints percentWidth="50.0"/>
+        </columnConstraints>
+
+        <!-- Product Name -->
+
+        <Label text="Product Name"
+               styleClass="product-form-label"
+               GridPane.columnIndex="0"
+               GridPane.rowIndex="0"/>
+
+        <TextField fx:id="productNameField"
+                   promptText="Enter product name"
+                   styleClass="product-form-field"
+                   GridPane.columnIndex="1"
+                   GridPane.rowIndex="0"/>
+
+        <!-- Product Code -->
+
+        <Label text="Product Code"
+               styleClass="product-form-label"
+               GridPane.columnIndex="0"
+               GridPane.rowIndex="1"/>
+
+        <TextField fx:id="productCodeField"
+                   promptText="Auto-generated product code"
+                   editable="false"
+                   styleClass="product-form-field"
+                   GridPane.columnIndex="1"
+                   GridPane.rowIndex="1"/>
+
+        <!-- Category -->
+
+        <Label text="Category"
+               styleClass="product-form-label"
+               GridPane.columnIndex="0"
+               GridPane.rowIndex="2"/>
+
+        <ComboBox fx:id="categoryComboBox"
+                  promptText="Select category"
+                  maxWidth="Infinity"
+                  styleClass="product-form-field"
+                  GridPane.columnIndex="1"
+                  GridPane.rowIndex="2"/>
+
+        <!-- Size -->
+
+        <Label text="Size"
+               styleClass="product-form-label"
+               GridPane.columnIndex="0"
+               GridPane.rowIndex="3"/>
+
+        <ComboBox fx:id="sizeComboBox"
+                  promptText="Select size"
+                  maxWidth="Infinity"
+                  styleClass="product-form-field"
+                  GridPane.columnIndex="1"
+                  GridPane.rowIndex="3"/>
+
+        <!-- Unit Price -->
+
+        <Label text="Unit Price (₹)"
+               styleClass="product-form-label"
+               GridPane.columnIndex="0"
+               GridPane.rowIndex="4"/>
+
+        <TextField fx:id="unitPriceField"
+                   promptText="Enter unit price"
+                   styleClass="product-form-field"
+                   GridPane.columnIndex="1"
+                   GridPane.rowIndex="4"/>
+
+        <!-- Available Quantity -->
+
+        <Label text="Available Quantity"
+               styleClass="product-form-label"
+               GridPane.columnIndex="0"
+               GridPane.rowIndex="5"/>
+
+        <TextField fx:id="quantityField"
+                   promptText="Enter quantity"
+                   styleClass="product-form-field"
+                   GridPane.columnIndex="1"
+                   GridPane.rowIndex="5"/>
+
+        <!-- Reorder Level -->
+
+        <Label text="Reorder Level"
+               styleClass="product-form-label"
+               GridPane.columnIndex="0"
+               GridPane.rowIndex="6"/>
+
+        <TextField fx:id="reorderLevelField"
+                   promptText="Enter minimum stock level"
+                   styleClass="product-form-field"
+                   GridPane.columnIndex="1"
+                   GridPane.rowIndex="6"/>
+
+    </GridPane>
+
+    <!-- DESCRIPTION -->
+
+    <Label text="Product Description"
+           styleClass="product-form-label"/>
+
+    <TextArea fx:id="descriptionArea"
+              promptText="Enter product description..."
+              prefHeight="90.0"
+              wrapText="true"
+              styleClass="product-description-field"/>
+
+    <!-- BUTTONS -->
+
+    <HBox alignment="CENTER_RIGHT" spacing="12.0">
+
+        <Button fx:id="cancelProductButton"
+                onAction="#handleCancelProduct"
+                text="Cancel"
+                prefWidth="110.0"
+                prefHeight="42.0"
+                styleClass="product-cancel-button"/>
+
+        <Button fx:id="saveProductButton"
+                onAction="#handleSaveProduct"
+                text="Save Product"
+                prefWidth="145.0"
+                prefHeight="42.0"
+                styleClass="product-save-button"/>
+
+    </HBox>
+
+</VBox>

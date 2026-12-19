@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane prefHeight="760.0" prefWidth="1360.0" stylesheets="@settings.css" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Settings.SettingsController">
+
+    <children>
+
+        <!-- BACKGROUND -->
+        <ImageView fitHeight="760.0" fitWidth="1360.0" pickOnBounds="true" preserveRatio="false" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+            <image>
+                <Image url="@AvanthiAadhi_AllScreens_Background_1360x760%20(1).png" />
+            </image>
+        </ImageView>
+
+        <!-- SIDEBAR -->
+        <VBox alignment="TOP_CENTER" opacity="0.95" prefHeight="760.0" prefWidth="245.0" spacing="7.0" styleClass="sidebar" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="1100.0" AnchorPane.topAnchor="0.0">
+
+            <children>
+
+                <ImageView fitHeight="130.0" fitWidth="180.0" preserveRatio="true">
+                    <image>
+                        <Image url="@logo.png" />
+                    </image>
+                    <VBox.margin>
+                        <Insets bottom="5.0" top="5.0" />
+                    </VBox.margin>
+                </ImageView>
+
+                <Label styleClass="sidebar-title" text="AvanthiAadhi" />
+
+                <Button onAction="#handleDashboard" prefHeight="40.0" prefWidth="215.0" styleClass="sidebar-button" text="Dashboard" />
+
+                <Button onAction="#handleCustomers" prefHeight="40.0" prefWidth="215.0" styleClass="sidebar-button" text="Customers" />
+
+                <Button onAction="#handleMeasurements" prefHeight="40.0" prefWidth="215.0" styleClass="sidebar-button" text="Measurements" />
+
+                <Button onAction="#handleTailoring" prefHeight="40.0" prefWidth="215.0" styleClass="sidebar-button" text="Tailoring" />
+
+                <Button onAction="#handleInventory" prefHeight="40.0" prefWidth="215.0" styleClass="sidebar-button" text="Inventory" />
+
+                <Button onAction="#handleOrders" prefHeight="40.0" prefWidth="215.0" styleClass="sidebar-button" text="Orders" />
+
+                <Button onAction="#handleBilling" prefHeight="40.0" prefWidth="215.0" styleClass="sidebar-button" text="Billing" />
+
+                <Button onAction="#handleReports" prefHeight="40.0" prefWidth="215.0" styleClass="sidebar-button" text="Reports" />
+
+                <Button prefHeight="40.0" prefWidth="215.0" styleClass="sidebar-active" text="Settings" />
+
+                <Button fx:id="logoutButton" onAction="#handleLogout" prefHeight="40.0" prefWidth="215.0" styleClass="logout-button" text="Logout" />
+
+            </children>
+        </VBox>
+
+        <!-- SETTINGS MAIN CONTENT -->
+        <VBox spacing="5.0" styleClass="settings-main" AnchorPane.bottomAnchor="39.0" AnchorPane.leftAnchor="275.0" AnchorPane.rightAnchor="30.0" AnchorPane.topAnchor="5.0">
+
+            <children>
+
+                <!-- HEADER -->
+                <VBox spacing="4.0">
+                    <children>
+                        <Label styleClass="settings-title" text="Settings" />
+
+                        <Label styleClass="settings-subtitle" text="Manage your boutique preferences and business information" />
+                    </children>
+                </VBox>
+
+                <!-- BOUTIQUE PROFILE -->
+                <VBox spacing="10.0" styleClass="settings-card">
+
+                    <children>
+
+                        <Label styleClass="settings-section-title" text="Boutique Profile" />
+
+                        <HBox spacing="15.0">
+                            <children>
+
+                                <VBox spacing="5.0" HBox.hgrow="ALWAYS">
+                                    <Label styleClass="settings-label" text="Boutique Name" />
+                                    <TextField fx:id="boutiqueNameField" promptText="Enter boutique name" styleClass="settings-field" text="AvanthiAadhi Boutique &amp; Tailoring" />
+                                </VBox>
+
+                                <VBox spacing="5.0" HBox.hgrow="ALWAYS">
+                                    <Label styleClass="settings-label" text="Contact Number" />
+                                    <TextField fx:id="contactField" promptText="Enter contact number" styleClass="settings-field" />
+                                </VBox>
+
+                            </children>
+                        </HBox>
+
+                        <HBox spacing="15.0">
+                            <children>
+
+                                <VBox spacing="5.0" HBox.hgrow="ALWAYS">
+                                    <Label styleClass="settings-label" text="Email Address" />
+                                    <TextField fx:id="emailField" promptText="Enter email address" styleClass="settings-field" />
+                                </VBox>
+
+                                <VBox spacing="5.0" HBox.hgrow="ALWAYS">
+                                    <Label styleClass="settings-label" text="Address" />
+                                    <TextField fx:id="addressField" promptText="Enter boutique address" styleClass="settings-field" />
+                                </VBox>
+
+                            </children>
+                        </HBox>
+
+                    </children>
+                </VBox>
+
+                <!-- BUSINESS SETTINGS -->
+                <VBox spacing="10.0" styleClass="settings-card">
+
+                    <children>
+
+                        <Label styleClass="settings-section-title" text="Business Information" />
+
+                        <HBox spacing="15.0">
+                            <children>
+
+                                <VBox spacing="5.0" HBox.hgrow="ALWAYS">
+                                    <Label styleClass="settings-label" text="GST Number" />
+                                    <TextField fx:id="gstNumberField" promptText="Enter GST number" styleClass="settings-field" />
+                                </VBox>
+
+                                <VBox spacing="5.0" HBox.hgrow="ALWAYS">
+                                    <Label styleClass="settings-label" text="Business Type" />
+                                    <ComboBox fx:id="businessTypeCombo" maxWidth="Infinity" promptText="Select business type" styleClass="settings-combo" />
+                                </VBox>
+
+                            </children>
+                        </HBox>
+
+                    </children>
+                </VBox>
+
+                <!-- ORDER SETTINGS -->
+                <VBox spacing="10.0" styleClass="settings-card">
+
+                    <children>
+
+                        <Label styleClass="settings-section-title" text="Order Settings" />
+
+                        <HBox spacing="15.0">
+                            <children>
+
+                                <VBox spacing="5.0" HBox.hgrow="ALWAYS">
+                                    <Label styleClass="settings-label" text="Default Delivery Period (Days)" />
+                                    <TextField fx:id="deliveryDaysField" promptText="Example: 7" styleClass="settings-field" />
+                                </VBox>
+
+                                <VBox spacing="5.0" HBox.hgrow="ALWAYS">
+                                    <Label styleClass="settings-label" text="Default Order Status" />
+                                    <ComboBox fx:id="orderStatusCombo" maxWidth="Infinity" promptText="Select status" styleClass="settings-combo" />
+                                </VBox>
+
+                            </children>
+                        </HBox>
+
+                    </children>
+                </VBox>
+
+                <!-- PAYMENT AND INVENTORY SETTINGS -->
+                <HBox spacing="13.0">
+
+                    <children>
+
+                        <VBox spacing="10.0" styleClass="settings-card" HBox.hgrow="ALWAYS">
+
+                            <children>
+                                <Label styleClass="settings-section-title" text="Payment Settings" />
+
+                                <Label styleClass="settings-label" text="Default Payment Method" />
+
+                                <ComboBox fx:id="paymentMethodCombo" maxWidth="Infinity" promptText="Select payment method" styleClass="settings-combo" />
+
+                                <Label styleClass="settings-help" text="Accepted methods can be configured later." />
+                            </children>
+                        </VBox>
+
+                        <VBox spacing="10.0" styleClass="settings-card" HBox.hgrow="ALWAYS">
+
+                            <children>
+                                <Label styleClass="settings-section-title" text="Inventory Settings" />
+
+                                <Label styleClass="settings-label" text="Low Stock Alert Level" />
+
+                                <TextField fx:id="lowStockLevelField" promptText="Example: 5" styleClass="settings-field" />
+
+                                <Label styleClass="settings-help" text="Alert when product quantity reaches this level." wrapText="true" />
+                            </children>
+                        </VBox>
+
+                    </children>
+                </HBox>
+
+                <!-- STAFF MANAGEMENT -->
+                <VBox spacing="10.0" styleClass="settings-card">
+
+                    <children>
+
+                        <Label styleClass="settings-section-title" text="Staff Management" />
+
+                        <HBox alignment="CENTER_LEFT" spacing="15.0">
+
+                            <children>
+
+                                <VBox spacing="4.0" HBox.hgrow="ALWAYS">
+
+                                    <children>
+                                        <Label styleClass="settings-help" text="Manage tailors and their active status." wrapText="true" />
+                                    </children>
+
+                                </VBox>
+
+                                <Button fx:id="manageTailorsButton" onAction="#handleManageTailors" prefHeight="40.0" prefWidth="160.0" styleClass="settings-save-button" text="Manage Tailors" />
+
+                            </children>
+                        </HBox>
+
+                    </children>
+                </VBox>
+
+                <!-- APPEARANCE -->
+                <HBox alignment="CENTER_LEFT" spacing="15.0" styleClass="settings-card">
+
+                    <children>
+
+                        <VBox spacing="4.0" HBox.hgrow="ALWAYS">
+                            <children>
+                                <Label styleClass="settings-section-title" text="Appearance" />
+
+                                <Label styleClass="settings-help" text="Boutique application theme" />
+                            </children>
+                        </VBox>
+
+                        <ComboBox fx:id="themeCombo" prefWidth="180.0" promptText="Select theme" styleClass="settings-combo" />
+
+                    </children>
+                </HBox>
+
+                <!-- ACTION BUTTONS -->
+                <HBox alignment="CENTER_RIGHT" spacing="12.0">
+
+                    <children>
+
+                        <Button fx:id="resetSettingsButton" onAction="#handleResetSettings" styleClass="settings-reset-button" text="Reset" />
+
+                        <Button fx:id="saveSettingsButton" onAction="#handleSaveSettings" styleClass="settings-save-button" text="Save Settings" />
+
+                    </children>
+                </HBox>
+
+            </children>
+        </VBox>
+
+    </children>
+</AnchorPane>

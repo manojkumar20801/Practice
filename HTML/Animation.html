@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+
+.ball {
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    background-color: red;
+
+    position: absolute;
+    animation: bounce 3s infinite;
+}
+
+@keyframes bounce {
+
+    0% {
+        top: 0;
+        left: 0;
+    }
+
+    25% {
+        top: 500px;
+        left: 300px;
+    }
+
+    50% {
+        top: 0;
+        left: 600px;
+    }
+
+    75% {
+        top: 500px;
+        left: 300px;
+    }
+
+    100% {
+        top: 0;
+        left: 0;
+    }
+}
+
+</style>
+</head>
+<body>
+
+<div class="ball"></div>
+
+</body>
+</html>

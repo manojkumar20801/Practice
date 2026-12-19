@@ -1,0 +1,364 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.net.URL?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.chart.BarChart?>
+<?import javafx.scene.chart.CategoryAxis?>
+<?import javafx.scene.chart.NumberAxis?>
+<?import javafx.scene.chart.PieChart?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane prefHeight="760.0" prefWidth="1360.0"
+            xmlns="http://javafx.com/javafx/26"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="Reports.ReportsController">
+
+    <stylesheets>
+        <URL value="@reports.css" />
+    </stylesheets>
+
+    <children>
+
+        <!-- BACKGROUND -->
+        <ImageView fitHeight="760.0"
+                   fitWidth="1360.0"
+                   preserveRatio="false"
+                   AnchorPane.bottomAnchor="0.0"
+                   AnchorPane.leftAnchor="0.0"
+                   AnchorPane.rightAnchor="0.0"
+                   AnchorPane.topAnchor="0.0">
+            <image>
+                <Image url="@AvanthiAadhi_AllScreens_Background_1360x760%20(1).png" />
+            </image>
+        </ImageView>
+
+        <!-- SIDEBAR -->
+        <VBox alignment="TOP_CENTER"
+              opacity="0.9"
+              prefHeight="760.0"
+              prefWidth="245.0"
+              spacing="8.0"
+              styleClass="sidebar"
+              AnchorPane.bottomAnchor="0.0"
+              AnchorPane.leftAnchor="0.0"
+              AnchorPane.rightAnchor="1100.0"
+              AnchorPane.topAnchor="0.0">
+
+            <padding>
+                <Insets bottom="20.0" left="15.0"
+                        right="15.0" top="20.0" />
+            </padding>
+
+            <children>
+
+                <ImageView fitHeight="130.0"
+                           fitWidth="180.0"
+                           preserveRatio="true">
+                    <image>
+                        <Image url="@logo.png" />
+                    </image>
+                </ImageView>
+
+                <Label styleClass="sidebar-title"
+                       text="AvanthiAadhi" />
+
+                <Button onAction="#handleDashboard"
+                        prefHeight="40.0" prefWidth="215.0"
+                        styleClass="sidebar-button"
+                        text="Dashboard" />
+
+                <Button onAction="#handleCustomers"
+                        prefHeight="40.0" prefWidth="215.0"
+                        styleClass="sidebar-button"
+                        text="Customers" />
+
+                <Button onAction="#handleMeasurements"
+                        prefHeight="40.0" prefWidth="215.0"
+                        styleClass="sidebar-button"
+                        text="Measurements" />
+
+                <Button onAction="#handleTailoring"
+                        prefHeight="40.0" prefWidth="215.0"
+                        styleClass="sidebar-button"
+                        text="Tailoring" />
+
+                <Button onAction="#handleInventory"
+                        prefHeight="40.0" prefWidth="215.0"
+                        styleClass="sidebar-button"
+                        text="Inventory" />
+
+                <Button onAction="#handleOrders"
+                        prefHeight="40.0" prefWidth="215.0"
+                        styleClass="sidebar-button"
+                        text="Orders" />
+
+                <Button onAction="#handleBilling"
+                        prefHeight="40.0" prefWidth="215.0"
+                        styleClass="sidebar-button"
+                        text="Billing" />
+
+                <Button prefHeight="40.0" prefWidth="215.0"
+                        styleClass="sidebar-active"
+                        text="Reports" />
+
+                <Button onAction="#handleSettings"
+                        prefHeight="40.0" prefWidth="215.0"
+                        styleClass="sidebar-button"
+                        text="Settings" />
+
+                <Button onAction="#handleLogout"
+                        prefHeight="45.0" prefWidth="215.0"
+                        styleClass="logout-button"
+                        text="Logout" />
+
+            </children>
+        </VBox>
+
+        <!-- REPORTS MAIN -->
+        <VBox spacing="14.0"
+              styleClass="reports-main"
+              AnchorPane.bottomAnchor="25.0"
+              AnchorPane.leftAnchor="275.0"
+              AnchorPane.rightAnchor="35.0"
+              AnchorPane.topAnchor="30.0">
+
+            <children>
+
+                <!-- HEADER -->
+                <VBox spacing="5.0">
+                    <children>
+                        <Label styleClass="reports-title"
+                               text="Reports &amp; Analytics" />
+
+                        <Label styleClass="reports-subtitle"
+                               text="Track boutique sales, orders, payments and inventory performance" />
+                    </children>
+                </VBox>
+
+                <!-- SUMMARY CARDS -->
+                <HBox spacing="15.0">
+                    <children>
+
+                        <VBox styleClass="inventory-summary-card"
+                              HBox.hgrow="ALWAYS">
+                            <children>
+                                <Label styleClass="inventory-card-title"
+                                       text="Total Sales" />
+                                <Label fx:id="totalSalesValue"
+                                       styleClass="inventory-card-value"
+                                       text="--" />
+                            </children>
+                        </VBox>
+
+                        <VBox styleClass="inventory-summary-card"
+                              HBox.hgrow="ALWAYS">
+                            <children>
+                                <Label styleClass="inventory-card-title"
+                                       text="Orders Completed" />
+                                <Label fx:id="completedOrdersValue"
+                                       styleClass="inventory-card-value"
+                                       text="--" />
+                            </children>
+                        </VBox>
+
+                        <VBox styleClass="inventory-summary-card"
+                              HBox.hgrow="ALWAYS">
+                            <children>
+                                <Label styleClass="inventory-card-title"
+                                       text="Payments Received" />
+                                <Label fx:id="paymentsReceivedValue"
+                                       styleClass="inventory-card-value"
+                                       text="--" />
+                            </children>
+                        </VBox>
+
+                        <VBox styleClass="inventory-summary-card"
+                              HBox.hgrow="ALWAYS">
+                            <children>
+                                <Label styleClass="inventory-card-title"
+                                       text="Outstanding Balance" />
+                                <Label fx:id="outstandingBalanceValue"
+                                       styleClass="inventory-card-value"
+                                       text="--" />
+                            </children>
+                        </VBox>
+
+                    </children>
+                </HBox>
+
+                <!-- CHARTS -->
+                <HBox prefHeight="205.0" spacing="18.0">
+                    <children>
+
+                        <!-- MONTHLY SALES BAR CHART -->
+                        <VBox spacing="8.0"
+                              styleClass="report-chart-card"
+                              HBox.hgrow="ALWAYS">
+
+                            <children>
+                                <Label styleClass="reports-section-title"
+                                       text="Monthly Sales Overview" />
+
+                                <BarChart fx:id="monthlySalesChart"
+                                          animated="false"
+                                          legendVisible="false"
+                                          prefHeight="170.0"
+                                          VBox.vgrow="ALWAYS">
+
+                                    <xAxis>
+                                        <CategoryAxis fx:id="monthAxis"
+                                                      label="Month" />
+                                    </xAxis>
+
+                                    <yAxis>
+                                        <NumberAxis fx:id="salesAxis"
+                                                    forceZeroInRange="true"
+                                                    label="Sales (₹)" />
+                                    </yAxis>
+
+                                </BarChart>
+                            </children>
+                        </VBox>
+
+                        <!-- ORDER STATUS PIE CHART -->
+                        <VBox prefWidth="330.0"
+                              spacing="8.0"
+                              styleClass="report-chart-card">
+
+                            <children>
+                                <Label styleClass="reports-section-title"
+                                       text="Order Status Distribution" />
+
+                                <PieChart fx:id="orderStatusChart"
+                                          animated="false"
+                                          labelsVisible="true"
+                                          legendVisible="true"
+                                          prefHeight="170.0"
+                                          VBox.vgrow="ALWAYS" />
+                            </children>
+                        </VBox>
+
+                    </children>
+                </HBox>
+
+                <!-- FILTERS -->
+                <HBox alignment="CENTER_LEFT" spacing="10.0">
+                    <children>
+
+                        <DatePicker fx:id="fromDatePicker"
+                                    prefWidth="145.0"
+                                    promptText="From Date" />
+
+                        <DatePicker fx:id="toDatePicker"
+                                    prefWidth="145.0"
+                                    promptText="To Date" />
+
+                        <ComboBox fx:id="reportTypeComboBox"
+                                  prefWidth="190.0"
+                                  promptText="Select Report Type" />
+
+                        <TextField fx:id="reportSearchField"
+                         onAction="#handleSearchReports"
+                                   promptText="Search reports..."
+                                   styleClass="inventory-search-field"
+                                   HBox.hgrow="ALWAYS" />
+
+                        <Button fx:id="filterReportButton"
+                                onAction="#handleFilterReport"
+                                prefHeight="38.0"
+                                prefWidth="90.0"
+                                styleClass="search-button"
+                                text="Filter" />
+
+                        <Button fx:id="exportReportButton"
+                                onAction="#handleExportReport"
+                                prefHeight="38.0"
+                                prefWidth="100.0"
+                                styleClass="add-product-button"
+                                text="Export" />
+
+                    </children>
+                </HBox>
+
+                <!-- TABLE TITLE -->
+                <Label styleClass="reports-section-title"
+                       text="Report Details" />
+
+                <!-- REPORT TABLE -->
+                <TableView fx:id="reportsTable"
+                           styleClass="inventory-table"
+                           VBox.vgrow="ALWAYS">
+
+                    <columns>
+
+                        <TableColumn fx:id="reportTypeColumn"
+                                     prefWidth="150.0"
+                                     text="Report Type" />
+
+                        <TableColumn fx:id="reportDateColumn"
+                                     prefWidth="110.0"
+                                     text="Date" />
+
+                        <TableColumn fx:id="totalOrdersColumn"
+                                     prefWidth="110.0"
+                                     text="Total Orders" />
+
+                        <TableColumn fx:id="totalSalesColumn"
+                                     prefWidth="130.0"
+                                     text="Total Sales" />
+
+                        <TableColumn fx:id="amountReceivedColumn"
+                                     prefWidth="145.0"
+                                     text="Amount Received" />
+
+                        <TableColumn fx:id="balanceColumn"
+                                     prefWidth="120.0"
+                                     text="Balance" />
+
+                    </columns>
+
+                    <columnResizePolicy>
+                        <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
+                    </columnResizePolicy>
+
+                </TableView>
+
+                <!-- FOOTER -->
+                <HBox alignment="CENTER_LEFT" spacing="10.0">
+                    <children>
+
+                        <Label styleClass="inventory-footer-label"
+                               text="Showing -- reports" />
+
+                        <Region HBox.hgrow="ALWAYS" />
+
+                        <Button styleClass="pagination-button"
+                                text="Previous" />
+
+                        <Label styleClass="pagination-current"
+                               text="1"
+                               textFill="WHITE" />
+
+                        <Button styleClass="pagination-button"
+                                text="Next" />
+
+                    </children>
+                </HBox>
+
+            </children>
+        </VBox>
+
+    </children>
+</AnchorPane>

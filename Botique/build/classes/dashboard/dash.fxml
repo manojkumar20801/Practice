@@ -1,0 +1,391 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.chart.BarChart?>
+<?import javafx.scene.chart.CategoryAxis?>
+<?import javafx.scene.chart.NumberAxis?>
+<?import javafx.scene.chart.PieChart?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane prefHeight="760.0" prefWidth="1360.0"
+            stylesheets="@dash.css"
+            xmlns="http://javafx.com/javafx/26"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="dashboard.DashController">
+
+    <children>
+
+        <!-- BACKGROUND -->
+        <ImageView fitHeight="760.0"
+                   fitWidth="1360.0"
+                   pickOnBounds="true"
+                   preserveRatio="false"
+                   AnchorPane.bottomAnchor="0.0"
+                   AnchorPane.leftAnchor="0.0"
+                   AnchorPane.rightAnchor="0.0"
+                   AnchorPane.topAnchor="0.0">
+
+            <image>
+                <Image url="@AvanthiAadhi_AllScreens_Background_1360x760%20(1).png"/>
+            </image>
+        </ImageView>
+
+        <!-- SIDEBAR -->
+        <VBox alignment="TOP_CENTER"
+              opacity="0.95"
+              prefHeight="760.0"
+              prefWidth="245.0"
+              spacing="7.0"
+              styleClass="sidebar"
+              AnchorPane.bottomAnchor="0.0"
+              AnchorPane.leftAnchor="0.0"
+              AnchorPane.rightAnchor="1115.0"
+              AnchorPane.topAnchor="0.0">
+
+            <children>
+
+                <ImageView fitHeight="130.0"
+                           fitWidth="180.0"
+                           preserveRatio="true">
+
+                    <image>
+                        <Image url="@logo.png"/>
+                    </image>
+
+                    <VBox.margin>
+                        <Insets bottom="5.0" top="5.0"/>
+                    </VBox.margin>
+                </ImageView>
+
+                <Label styleClass="sidebar-title"
+                       text="AvanthiAadhi"/>
+
+                <Button prefHeight="40.0"
+                        prefWidth="215.0"
+                        styleClass="sidebar-active"
+                        text="Dashboard"/>
+
+                <Button onAction="#handleCustomers"
+                        prefHeight="40.0"
+                        prefWidth="215.0"
+                        styleClass="sidebar-button"
+                        text="Customers"/>
+
+                <Button onAction="#handleMeaurements"
+                        prefHeight="40.0"
+                        prefWidth="215.0"
+                        styleClass="sidebar-button"
+                        text="Measurements"/>
+
+                <Button onAction="#handleTailoring"
+                        prefHeight="40.0"
+                        prefWidth="215.0"
+                        styleClass="sidebar-button"
+                        text="Tailoring"/>
+
+                <Button onAction="#handleInventory"
+                        prefHeight="40.0"
+                        prefWidth="215.0"
+                        styleClass="sidebar-button"
+                        text="Inventory"/>
+
+                <Button onAction="#handleOrders"
+                        prefHeight="40.0"
+                        prefWidth="215.0"
+                        styleClass="sidebar-button"
+                        text="Orders"/>
+
+                <Button onAction="#handleBilling"
+                        prefHeight="40.0"
+                        prefWidth="215.0"
+                        styleClass="sidebar-button"
+                        text="Billing"/>
+
+                <Button onAction="#handleReports"
+                        prefHeight="40.0"
+                        prefWidth="215.0"
+                        styleClass="sidebar-button"
+                        text="Reports"/>
+
+                <Button onAction="#handleSettings"
+                        prefHeight="40.0"
+                        prefWidth="215.0"
+                        styleClass="sidebar-button"
+                        text="Settings"/>
+
+                <Button fx:id="logoutButton"
+                        onAction="#handleLogout"
+                        prefHeight="40.0"
+                        prefWidth="215.0"
+                        styleClass="logout-button"
+                        text="Logout"/>
+
+            </children>
+        </VBox>
+
+        <!-- MAIN DASHBOARD -->
+        <VBox spacing="12.0"
+              styleClass="main-content"
+              AnchorPane.bottomAnchor="20.0"
+              AnchorPane.leftAnchor="260.0"
+              AnchorPane.rightAnchor="25.0"
+              AnchorPane.topAnchor="20.0">
+
+            <children>
+
+                <!-- HEADER -->
+                <HBox alignment="CENTER_LEFT"
+                      prefHeight="55.0"
+                      styleClass="header-box">
+
+                    <children>
+
+                        <Label styleClass="header-welcome"
+                               text="Welcome to AvanthiAadhi Boutique"/>
+
+                        <HBox HBox.hgrow="ALWAYS"/>
+
+                        <Label fx:id="headerDateLabel"
+                               styleClass="header-date"
+                               text=""/>
+
+                    </children>
+                </HBox>
+
+                <!-- SUMMARY CARDS -->
+                <HBox prefHeight="85.0"
+                      spacing="14.0"
+                      styleClass="summary-container">
+
+                    <children>
+
+                        <VBox styleClass="summary-card"
+                              HBox.hgrow="ALWAYS">
+                            <children>
+                                <Label styleClass="summary-title"
+                                       text="Total Customers"/>
+                                <Label fx:id="totalCustomersLabel"
+                                       styleClass="summary-value"
+                                       text="--"/>
+                            </children>
+                        </VBox>
+
+                        <VBox styleClass="summary-card"
+                              HBox.hgrow="ALWAYS">
+                            <children>
+                                <Label styleClass="summary-title"
+                                       text="Total Orders"/>
+                                <Label fx:id="totalOrdersLabel"
+                                       styleClass="summary-value"
+                                       text="--"/>
+                            </children>
+                        </VBox>
+
+                        <VBox styleClass="summary-card"
+                              HBox.hgrow="ALWAYS">
+                            <children>
+                                <Label styleClass="summary-title"
+                                       text="Pending Orders"/>
+                                <Label fx:id="pendingOrdersLabel"
+                                       styleClass="summary-value"
+                                       text="--"/>
+                            </children>
+                        </VBox>
+
+                        <VBox styleClass="summary-card"
+                              HBox.hgrow="ALWAYS">
+                            <children>
+                                <Label styleClass="summary-title"
+                                       text="Monthly Sales"/>
+                                <Label fx:id="monthlySalesLabel"
+                                       styleClass="summary-value"
+                                       text="--"/>
+                            </children>
+                        </VBox>
+
+                    </children>
+                </HBox>
+
+                <!-- CHARTS -->
+                <HBox prefHeight="220.0"
+                      spacing="14.0"
+                      styleClass="dashboard-chart-row">
+
+                    <children>
+
+                        <!-- MONTHLY SALES -->
+                        <VBox styleClass="dashboard-chart-card"
+                              HBox.hgrow="ALWAYS">
+
+                            <children>
+
+                                <Label styleClass="section-title"
+                                       text="Monthly Sales"/>
+
+                                <BarChart fx:id="monthlySalesChart"
+                                          animated="false"
+                                          legendVisible="false"
+                                          prefHeight="180.0"
+                                          VBox.vgrow="ALWAYS">
+
+                                    <xAxis>
+                                        <CategoryAxis label="Month"/>
+                                    </xAxis>
+
+                                    <yAxis>
+                                        <NumberAxis forceZeroInRange="true"
+                                                    label="Sales (₹)"/>
+                                    </yAxis>
+
+                                </BarChart>
+
+                            </children>
+                        </VBox>
+
+                        <!-- ORDER STATUS -->
+                        <VBox prefWidth="390.0"
+                              styleClass="dashboard-chart-card">
+
+                            <children>
+
+                                <Label styleClass="section-title"
+                                       text="Order Status"/>
+
+                                <PieChart fx:id="orderStatusChart"
+                                          animated="false"
+                                          labelsVisible="true"
+                                          legendVisible="true"
+                                          prefHeight="180.0"
+                                          VBox.vgrow="ALWAYS"/>
+
+                            </children>
+                        </VBox>
+
+                    </children>
+                </HBox>
+
+                <!-- RECENT ORDERS AND LOW STOCK -->
+                <HBox prefHeight="190.0"
+                      spacing="14.0"
+                      styleClass="dashboard-bottom-row"
+                      VBox.vgrow="ALWAYS">
+
+                    <children>
+
+                        <!-- RECENT ORDERS -->
+                        <VBox styleClass="recent-orders-card"
+                              HBox.hgrow="ALWAYS">
+
+                            <children>
+
+                                <Label styleClass="section-title"
+                                       text="Recent Orders"/>
+
+                                <TableView fx:id="recentOrdersTable"
+                                           prefHeight="150.0"
+                                           VBox.vgrow="ALWAYS">
+
+                                    <columns>
+
+                                        <TableColumn fx:id="orderIdColumn"
+                                                     prefWidth="95.0"
+                                                     text="Order ID"/>
+
+                                        <TableColumn fx:id="customerColumn"
+                                                     prefWidth="160.0"
+                                                     text="Customer"/>
+
+                                        <TableColumn fx:id="dressTypeColumn"
+                                                     prefWidth="145.0"
+                                                     text="Dress Type"/>
+
+                                        <TableColumn fx:id="statusColumn"
+                                                     prefWidth="110.0"
+                                                     text="Status"/>
+
+                                        <TableColumn fx:id="dateColumn"
+                                                     prefWidth="110.0"
+                                                     text="Date"/>
+
+                                    </columns>
+                                </TableView>
+
+                            </children>
+                        </VBox>
+
+                        <!-- LOW STOCK -->
+                        <VBox prefWidth="240.0"
+                              styleClass="low-stock-card">
+
+                            <children>
+
+                                <Label styleClass="section-title"
+                                       text="Low Stock Alert"/>
+
+                                <Label fx:id="lowStockCountLabel"
+                                       styleClass="low-stock-value"
+                                       text="-- Items"/>
+
+                                <Label styleClass="low-stock-text"
+                                       text="Stock levels need attention"
+                                       wrapText="true"/>
+
+                                <Button onAction="#handleInventory"
+                                        styleClass="quick-action-button"
+                                        text="View Inventory"/>
+
+                            </children>
+                        </VBox>
+
+                    </children>
+                </HBox>
+
+                <!-- QUICK ACTIONS -->
+                <VBox prefHeight="75.0"
+                      styleClass="quick-actions-card">
+
+                    <children>
+
+                        <Label styleClass="section-title"
+                               text="Quick Actions"/>
+
+                        <HBox alignment="CENTER_LEFT"
+                              spacing="12.0"
+                              styleClass="quick-actions-row">
+
+                            <children>
+
+                                <Button onAction="#handleNewCustomer"
+                                        styleClass="quick-action-button"
+                                        text="+ New Customer"/>
+
+                                <Button onAction="#handleNewOrder"
+                                        styleClass="quick-action-button"
+                                        text="+ New Order"/>
+
+                                <Button onAction="#handleCreateBill"
+                                        styleClass="quick-action-button"
+                                        text="+ Create Bill"/>
+
+                                <Button onAction="#handleAddStock"
+                                        styleClass="quick-action-button"
+                                        text="+ Add Stock"/>
+
+                            </children>
+                        </HBox>
+                    </children>
+                </VBox>
+
+            </children>
+        </VBox>
+
+    </children>
+</AnchorPane>

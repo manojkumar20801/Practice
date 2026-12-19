@@ -1,0 +1,531 @@
+
+/* =====================================
+   TAILORING MAIN CONTENT
+===================================== */
+
+.tailoring-main {
+   -fx-background-color: rgba(248, 245, 239, 0.94);
+    -fx-background-radius: 18px;
+    -fx-padding: 25px;
+    -fx-spacing: 17px;
+    -fx-alignment: TOP-LEFT;
+}
+
+/* =====================================
+   HEADER
+===================================== */
+
+.tailoring-title {
+    -fx-text-fill: #123D32;
+    -fx-font-family: "Arial";
+    -fx-font-size: 25px;
+    -fx-font-weight: bold;
+}
+
+.tailoring-subtitle {
+    -fx-text-fill: #64766D;
+    -fx-font-family: "Arial";
+    -fx-font-size: 13px;
+}
+
+/* =====================================
+   SUMMARY CARDS
+===================================== */
+
+.tailoring-summary-card {
+    -fx-background-color: rgba(255, 255, 255, 0.95);
+    -fx-background-radius: 12px;
+    -fx-border-color: #D8C9A8;
+    -fx-border-radius: 12px;
+    -fx-border-width: 1px;
+    -fx-padding: 15px;
+    -fx-spacing: 9px;
+}
+
+.tailoring-card-title {
+    -fx-text-fill: #64766D;
+    -fx-font-family: "Arial";
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.tailoring-card-value {
+    -fx-text-fill: #123D32;
+    -fx-font-family: "Arial";
+    -fx-font-size: 25px;
+    -fx-font-weight: bold;
+}
+
+/* =====================================
+   SEARCH FIELD
+===================================== */
+
+.tailoring-search-field {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 8px;
+    -fx-border-color: #D8D0C2;
+    -fx-border-radius: 8px;
+    -fx-border-width: 1px;
+    -fx-padding: 10px 12px;
+    -fx-font-family: "Arial";
+    -fx-font-size: 13px;
+    -fx-text-fill: #123D32;
+    -fx-prompt-text-fill: #A0A69F;
+}
+
+.tailoring-search-field:focused {
+    -fx-border-color: #C6A15B;
+    -fx-border-width: 1.5px;
+}
+
+/* =====================================
+   SEARCH BUTTON
+===================================== */
+
+.tailoring-search-button {
+    -fx-background-color: #1C493D;
+    -fx-text-fill: #F8F5EF;
+    -fx-font-family: "Arial";
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8px;
+    -fx-cursor: hand;
+}
+
+.tailoring-search-button:hover {
+    -fx-background-color: #285747;
+    -fx-text-fill: #C6A15B;
+}
+
+/* =====================================
+   ADD TAILORING BUTTON
+===================================== */
+
+.tailoring-add-button {
+    -fx-background-color: #123D32;
+    -fx-text-fill: #F8F5EF;
+    -fx-font-family: "Arial";
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 9px;
+    -fx-padding: 9px 15px;
+    -fx-cursor: hand;
+}
+
+.tailoring-add-button:hover {
+    -fx-background-color: #1C5948;
+    -fx-text-fill: #C6A15B;
+}
+
+/* =====================================
+   TABLE CARD
+===================================== */
+
+.tailoring-table-card {
+    -fx-background-color: rgba(255, 255, 255, 0.96);
+    -fx-background-radius: 12px;
+    -fx-border-color: #E5DED0;
+    -fx-border-radius: 12px;
+    -fx-border-width: 1px;
+    -fx-padding: 15px;
+    -fx-spacing: 12px;
+}
+
+.tailoring-table-title {
+    -fx-text-fill: #123D32;
+    -fx-font-family: "Arial";
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+
+/* =====================================
+   TABLE VIEW
+===================================== */
+
+.tailoring-table {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 9px;
+    -fx-border-color: #E5DED0;
+    -fx-border-radius: 9px;
+    -fx-border-width: 1px;
+    -fx-table-cell-border-color: #EEE9E0;
+    -fx-font-family: "Arial";
+    -fx-font-size: 12px;
+}
+
+.tailoring-table .column-header-background {
+    -fx-background-color: #E9E1D3;
+    -fx-background-radius: 9px 9px 0px 0px;
+}
+
+.tailoring-table .column-header {
+    -fx-background-color: #E9E1D3;
+    -fx-border-color: #D8D0C2;
+    -fx-size: 38px;
+}
+
+.tailoring-table .column-header .label {
+    -fx-text-fill: #123D32;
+    -fx-font-family: "Arial";
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+.tailoring-table .table-cell {
+    -fx-text-fill: #40584D;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 9px 7px;
+}
+
+.tailoring-table .table-row-cell {
+    -fx-background-color: #FFFFFF;
+    -fx-cell-size: 38px;
+}
+
+.tailoring-table .table-row-cell:odd {
+    -fx-background-color: #FAF8F3;
+}
+
+.tailoring-table .table-row-cell:selected {
+    -fx-background-color: #E9E1D3;
+}
+
+.tailoring-table .table-row-cell:selected .text {
+    -fx-fill: #123D32;
+}
+
+/* =====================================
+   TABLE SCROLL BAR
+===================================== */
+
+.tailoring-table .scroll-bar:vertical,
+.tailoring-table .scroll-bar:horizontal {
+    -fx-background-color: #F8F5EF;
+}
+
+.tailoring-table .scroll-bar .thumb {
+    -fx-background-color: #B7A98D;
+    -fx-background-radius: 8px;
+}
+
+/* =====================================
+   FOOTER
+===================================== */
+
+.tailoring-footer-label {
+    -fx-text-fill: #52635A;
+    -fx-font-family: "Arial";
+    -fx-font-size: 12px;
+}
+
+/* =====================================
+   PAGINATION BUTTONS
+===================================== */
+
+.tailoring-pagination-button {
+    -fx-background-color: #FFFFFF;
+    -fx-text-fill: #123D32;
+    -fx-border-color: #D8D0C2;
+    -fx-border-radius: 7px;
+    -fx-background-radius: 7px;
+    -fx-font-family: "Arial";
+    -fx-font-size: 11px;
+    -fx-padding: 6px 12px;
+    -fx-cursor: hand;
+}
+
+.tailoring-pagination-button:hover {
+    -fx-background-color: #E9E1D3;
+}
+
+.tailoring-pagination-current {
+    -fx-background-color: #123D32;
+    -fx-text-fill: #F8F5EF;
+    -fx-background-radius: 7px;
+    -fx-font-family: "Arial";
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-padding: 6px 12px;
+}
+
+/* =====================================
+   SIDEBAR
+===================================== */
+
+.sidebar {
+    -fx-background-color: #123D32;
+    -fx-padding: 12px;
+    -fx-spacing: 7px;
+    -fx-alignment: TOP_CENTER;
+}
+
+.sidebar-title {
+    -fx-text-fill: #F8F5EF;
+    -fx-font-family: "Georgia";
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+}
+
+.sidebar-button {
+    -fx-background-color: #1C493D;
+    -fx-text-fill: #F8F5EF;
+    -fx-font-family: "Arial";
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 8px 18px;
+    -fx-background-radius: 10px;
+    -fx-border-color: #356354;
+    -fx-border-radius: 10px;
+    -fx-cursor: hand;
+}
+
+.sidebar-button:hover {
+    -fx-background-color: #285747;
+    -fx-text-fill: #C6A15B;
+    -fx-border-color: #C6A15B;
+}
+
+.sidebar-active {
+    -fx-background-color: #C6A15B;
+    -fx-text-fill: #123D32;
+    -fx-font-family: "Arial";
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 8px 18px;
+    -fx-background-radius: 10px;
+    -fx-cursor: hand;
+}
+
+.logout-button {
+    -fx-background-color: #8B3A3A;
+    -fx-text-fill: #F8F5EF;
+    -fx-font-family: "Arial";
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 8px 18px;
+    -fx-background-radius: 10px;
+    -fx-cursor: hand;
+}
+
+.logout-button:hover {
+    -fx-background-color: #A44747;
+}
+
+
+/* =====================================
+   TAILORING POPUP MAIN
+===================================== */
+
+.tailoring-popup-main {
+    -fx-background-color: rgba(248, 245, 239, 0.98);
+    -fx-background-radius: 16px;
+    -fx-padding: 20px;
+    -fx-spacing: 14px;
+}
+
+/* =====================================
+   POPUP HEADER
+===================================== */
+
+.tailoring-popup-title {
+    -fx-text-fill: #123D32;
+    -fx-font-family: "Arial";
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+}
+
+.tailoring-popup-subtitle {
+    -fx-text-fill: #64766D;
+    -fx-font-family: "Arial";
+    -fx-font-size: 12px;
+}
+
+/* =====================================
+   POPUP CARDS
+===================================== */
+
+.tailoring-popup-card {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 11px;
+    -fx-border-color: #D8C9A8;
+    -fx-border-radius: 11px;
+    -fx-border-width: 1px;
+    -fx-padding: 12px 14px;
+    -fx-spacing: 10px;
+}
+
+.tailoring-popup-section-title {
+    -fx-text-fill: #123D32;
+    -fx-font-family: "Arial";
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+/* =====================================
+   FORM LABELS
+===================================== */
+
+.tailoring-form-label {
+    -fx-text-fill: #40584D;
+    -fx-font-family: "Arial";
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+/* =====================================
+   FORM FIELDS
+===================================== */
+
+.tailoring-form-field {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 7px;
+    -fx-border-color: #D8D0C2;
+    -fx-border-radius: 7px;
+    -fx-border-width: 1px;
+    -fx-pref-height: 34px;
+    -fx-font-family: "Arial";
+    -fx-font-size: 12px;
+    -fx-text-fill: #123D32;
+}
+
+.tailoring-form-field:focused {
+    -fx-border-color: #C6A15B;
+    -fx-border-width: 1.5px;
+}
+
+.tailoring-form-field .list-cell {
+    -fx-text-fill: #123D32;
+    -fx-font-family: "Arial";
+    -fx-font-size: 12px;
+}
+
+/* =====================================
+   NOTES TEXT AREA
+===================================== */
+
+.tailoring-form-textarea {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 7px;
+    -fx-border-color: #D8D0C2;
+    -fx-border-radius: 7px;
+    -fx-font-family: "Arial";
+    -fx-font-size: 12px;
+    -fx-text-fill: #123D32;
+}
+
+.tailoring-form-textarea:focused {
+    -fx-border-color: #C6A15B;
+}
+
+.tailoring-form-textarea .content {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 7px;
+}
+
+/* =====================================
+   CANCEL BUTTON
+===================================== */
+
+.tailoring-cancel-button {
+    -fx-background-color: #FFFFFF;
+    -fx-text-fill: #123D32;
+    -fx-font-family: "Arial";
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-border-color: #C6A15B;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-border-width: 1px;
+    -fx-cursor: hand;
+}
+
+.tailoring-cancel-button:hover {
+    -fx-background-color: #F1E8D8;
+}
+
+/* =====================================
+   ASSIGN WORK BUTTON
+===================================== */
+
+.tailoring-save-button {
+    -fx-background-color: #123D32;
+    -fx-text-fill: #F8F5EF;
+    -fx-font-family: "Arial";
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8px;
+    -fx-cursor: hand;
+}
+
+.tailoring-save-button:hover {
+    -fx-background-color: #1C5948;
+    -fx-text-fill: #C6A15B;
+}
+.tailoring-update-button {
+    -fx-background-color: #123D32;
+    -fx-text-fill: #F8F5EF;
+    -fx-font-family: "Arial";
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8px;
+    -fx-padding: 9px 20px;
+    -fx-cursor: hand;
+}
+
+.tailoring-update-button:hover {
+    -fx-background-color: #1C5948;
+}
+
+
+.tailoring-view-value {
+    -fx-text-fill: #123D32;
+    -fx-font-family: "Arial";
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-background-color: rgba(255,255,255,0.85);
+    -fx-background-radius: 8px;
+    -fx-padding: 9px 11px;
+    -fx-border-color: #E5DED0;
+    -fx-border-radius: 8px;
+    -fx-max-width: Infinity;
+}
+
+.tailoring-view-notes {
+    -fx-text-fill: #123D32;
+    -fx-font-family: "Arial";
+    -fx-font-size: 13px;
+    -fx-background-color: rgba(255,255,255,0.85);
+    -fx-background-radius: 8px;
+    -fx-padding: 10px;
+    -fx-border-color: #E5DED0;
+    -fx-border-radius: 8px;
+}
+
+
+.customer-results-list {
+    -fx-background-color: #F8F5EF;
+    -fx-border-color: #C6A15B;
+    -fx-border-width: 1px;
+    -fx-border-radius: 6px;
+    -fx-background-radius: 6px;
+}
+
+.customer-results-list .list-cell {
+    -fx-padding: 8px;
+    -fx-text-fill: #123D32;
+    -fx-font-size: 13px;
+    -fx-background-color: #F8F5EF;
+}
+
+.customer-results-list .list-cell:selected {
+    -fx-background-color: #123D32;
+    -fx-text-fill: #F8F5EF;
+}
+
+.customer-results-list .list-cell:hover {
+    -fx-background-color: #E8E0D0;
+}
+

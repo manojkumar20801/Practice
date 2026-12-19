@@ -1,0 +1,81 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/Other/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 18-Nov-2026, 1:56:37 am
+    Author     : Manoj
+*/
+
+
+
+/* Welcome Card */
+
+/* Welcome Card */
+.welcome-card {
+    -fx-background-color: rgba(248, 245, 239, 0.96);
+    -fx-background-radius: 22px;
+    -fx-border-color: #C6A15B;
+    -fx-border-width: 2px;
+    -fx-border-radius: 22px;
+    -fx-padding: 28px;
+    -fx-spacing: 16px;
+    -fx-alignment: center;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 18, 0.15, 0, 5);
+}
+
+/* Welcome Heading */
+.welcome-title {
+    -fx-text-fill: #123D32;
+    -fx-font-size: 30px;
+    -fx-font-weight: bold;
+}
+
+/* Subtitle */
+.welcome-subtitle {
+    -fx-text-fill: #80643B;
+    -fx-font-size: 17px;
+}
+
+/* Text Fields */
+.login-field {
+    -fx-background-color: white;
+    -fx-background-radius: 25px;
+    -fx-border-color: #D9C49B;
+    -fx-border-radius: 25px;
+    -fx-padding: 8px 18px;
+    -fx-font-size: 15px;
+}
+
+/* Login Button */
+.login-button {
+    -fx-background-color: #123D32;
+    -fx-text-fill: white;
+    -fx-background-radius: 25px;
+    -fx-border-color: #C6A15B;
+    -fx-border-radius: 25px;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+.login-button:hover {
+    -fx-background-color: #1B5948;
+}
+
+/* Remember Me */
+.check-label {
+    -fx-font-size: 13px;
+    -fx-text-fill: #123D32;
+}
+
+/* Forgot Password */
+.forgot-password {
+    -fx-font-size: 13px;
+    -fx-text-fill: #80643B;
+    -fx-font-weight: bold;
+    -fx-underline: true;
+    -fx-border-color: transparent;
+    -fx-background-color: transparent;
+}
+

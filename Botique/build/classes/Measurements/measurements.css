@@ -1,0 +1,415 @@
+
+/* =================================
+   MEASUREMENTS MAIN CONTENT
+================================= */
+.measurement-main {
+    -fx-background-color: rgba(248, 245, 239, 0.94);
+    -fx-background-radius: 18px;
+    -fx-padding: 25px;
+    -fx-spacing: 20px;
+    -fx-alignment: TOP-LEFT;
+}
+
+/* =================================
+   HEADER
+================================= */
+
+.measurement-header {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 18px;
+    -fx-padding: 15px 25px;
+    -fx-alignment: CENTER_LEFT;
+}
+
+.measurement-title {
+    -fx-text-fill: #123D32;
+    -fx-font-family: "Georgia";
+    -fx-font-size: 25px;
+    -fx-font-weight: bold;
+}
+
+/* =================================
+   ADD MEASUREMENT BUTTON
+================================= */
+
+.add-measurement-button {
+    -fx-background-color: #123D32;
+    -fx-text-fill: #F8F5EF;
+    -fx-font-family: "Arial";
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 10px;
+    -fx-padding: 12px 20px;
+    -fx-cursor: hand;
+}
+
+.add-measurement-button:hover {
+    -fx-background-color: #C6A15B;
+    -fx-text-fill: #123D32;
+}
+
+/* =================================
+   SEARCH ROW
+================================= */
+
+.measurement-search-row {
+    -fx-spacing: 15px;
+    -fx-alignment: CENTER_LEFT;
+}
+
+.measurement-search-field {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 10px;
+    -fx-border-color: #DDD9CF;
+    -fx-border-radius: 10px;
+    -fx-padding: 12px;
+    -fx-font-family: "Arial";
+    -fx-font-size: 14px;
+}
+
+.measurement-search-field:focused {
+    -fx-border-color: #C6A15B;
+    -fx-border-width: 1.5px;
+}
+
+/* =================================
+   SEARCH BUTTON
+================================= */
+
+.search-button {
+    -fx-background-color: #123D32;
+    -fx-text-fill: #F8F5EF;
+    -fx-font-family: "Arial";
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 10px;
+    -fx-padding: 11px 22px;
+    -fx-cursor: hand;
+}
+
+.search-button:hover {
+    -fx-background-color: #C6A15B;
+    -fx-text-fill: #123D32;
+}
+
+/* =================================
+   MEASUREMENTS TABLE
+================================= */
+
+.measurement-table {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 15px;
+    -fx-border-color: #E5E0D6;
+    -fx-border-radius: 15px;
+    -fx-table-cell-border-color: #EEEAE2;
+    -fx-font-family: "Arial";
+    -fx-font-size: 13px;
+}
+
+.measurement-table .column-header-background {
+    -fx-background-color: #123D32;
+    -fx-background-radius: 12px 12px 0 0;
+}
+
+.measurement-table .column-header {
+    -fx-background-color: #123D32;
+    -fx-size: 45px;
+}
+
+.measurement-table .column-header .label {
+    -fx-text-fill: #F8F5EF;
+    -fx-font-family: "Arial";
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+}
+
+.measurement-table .table-row-cell {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: transparent transparent #EEEAE2 transparent;
+}
+
+.measurement-table .table-row-cell:odd {
+    -fx-background-color: #FBF9F5;
+}
+
+.measurement-table .table-row-cell:selected {
+    -fx-background-color: #E8E1D2;
+}
+
+.measurement-table .table-cell {
+    -fx-text-fill: #333333;
+    -fx-padding: 10px;
+    -fx-alignment: CENTER_LEFT;
+}
+
+.measurement-table .placeholder .label {
+    -fx-text-fill: #888888;
+}
+
+/* =================================
+   DASHBOARD BUTTON
+================================= */
+
+.dashboard-button {
+    -fx-background-color: #123D32;
+    -fx-text-fill: #F8F5EF;
+    -fx-font-family: "Arial";
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 10px;
+    -fx-border-radius: 10px;
+    -fx-cursor: hand;
+    -fx-padding: 10px 18px;
+}
+
+.dashboard-button:hover {
+    -fx-background-color: #C6A15B;
+    -fx-text-fill: #123D32;
+}
+
+.dashboard-button:pressed {
+    -fx-background-color: #0D2E26;
+}
+
+/* =================================
+   SIDEBAR
+================================= */
+
+.sidebar {
+    -fx-background-color: #123D32;
+    -fx-padding: 12px;
+    -fx-spacing: 7px;
+    -fx-alignment: TOP-CENTER;
+}
+
+.sidebar-button {
+    -fx-background-color: #1C493D;
+    -fx-text-fill: #F8F5EF;
+    -fx-font-family: "Arial";
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 10px 18px;
+    -fx-background-radius: 10px;
+    -fx-cursor: hand;
+    -fx-border-color: #356354;
+    -fx-border-radius: 10px;
+    -fx-border-width: 0.7px;
+}
+
+.sidebar-button:hover {
+    -fx-background-color: #285747;
+    -fx-text-fill: #C6A15B;
+    -fx-border-color: #C6A15B;
+}
+
+.sidebar-active {
+    -fx-background-color: #C6A15B;
+    -fx-text-fill: #123D32;
+    -fx-font-family: "Arial";
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 10px;
+    -fx-padding: 10px 18px;
+    -fx-alignment: CENTER_LEFT;
+    -fx-cursor: hand;
+}
+
+.logout-button {
+    -fx-background-color: #8B3A3A;
+    -fx-text-fill: #F8F5EF;
+    -fx-font-family: "Arial";
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 10px 18px;
+    -fx-background-radius: 10px;
+    -fx-cursor: hand;
+}
+
+.logout-button:hover {
+    -fx-background-color: #C6A15B;
+    -fx-text-fill: #123D32;
+}
+
+.sidebar-title {
+    -fx-text-fill: #F8F5EF;
+    -fx-font-family: "Georgia";
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+}
+
+
+
+/* =================================
+   ADD MEASUREMENT POPUP
+================================= */
+
+.add-measurement-main {
+    -fx-background-color: #F8F5EF;
+    -fx-padding: 25px;
+    -fx-spacing: 16px;
+    -fx-alignment: TOP-LEFT;
+}
+
+/* Popup Title */
+
+.popup-title {
+    -fx-text-fill: #123D32;
+    -fx-font-family: "Georgia";
+    -fx-font-size: 25px;
+    -fx-font-weight: bold;
+}
+
+.measurement-subtitle {
+    -fx-text-fill: #777168;
+    -fx-font-family: "Arial";
+    -fx-font-size: 13px;
+}
+
+/* Form Labels */
+
+.form-label {
+    -fx-text-fill: #123D32;
+    -fx-font-family: "Arial";
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+/* Text Fields */
+
+.form-field {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 8px;
+    -fx-border-color: #DDD9CF;
+    -fx-border-radius: 8px;
+    -fx-padding: 10px;
+    -fx-font-family: "Arial";
+    -fx-font-size: 14px;
+}
+
+.form-field:focused {
+    -fx-border-color: #C6A15B;
+    -fx-border-width: 1.5px;
+}
+
+/* ComboBox */
+
+.combo-box {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 8px;
+    -fx-border-color: #DDD9CF;
+    -fx-border-radius: 8px;
+    -fx-font-family: "Arial";
+    -fx-font-size: 14px;
+}
+
+.combo-box:focused {
+    -fx-border-color: #C6A15B;
+}
+
+/* DatePicker */
+
+.date-picker {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 8px;
+    -fx-border-color: #DDD9CF;
+    -fx-border-radius: 8px;
+    -fx-font-family: "Arial";
+    -fx-font-size: 14px;
+}
+
+.date-picker:focused {
+    -fx-border-color: #C6A15B;
+}
+
+/* Additional Notes */
+
+.form-address {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #DDD9CF;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-font-family: "Arial";
+    -fx-font-size: 14px;
+    -fx-padding: 8px;
+}
+
+.form-address:focused {
+    -fx-border-color: #C6A15B;
+}
+
+/* Cancel Button */
+
+.cancel-button {
+    -fx-background-color: #E8E3DA;
+    -fx-text-fill: #123D32;
+    -fx-font-family: "Arial";
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 10px;
+    -fx-padding: 12px 22px;
+    -fx-cursor: hand;
+}
+
+.cancel-button:hover {
+    -fx-background-color: #D6CFC2;
+}
+
+/* Save Measurement Button */
+
+.save-measurement-button {
+    -fx-background-color: #123D32;
+    -fx-text-fill: #F8F5EF;
+    -fx-font-family: "Arial";
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 10px;
+    -fx-padding: 12px 22px;
+    -fx-cursor: hand;
+}
+
+.save-measurement-button:hover {
+    -fx-background-color: #C6A15B;
+    -fx-text-fill: #123D32;
+}
+
+
+
+/* VIEW MEASUREMENT POPUP */
+
+.measurement-value {
+    -fx-text-fill: #123D32;
+    -fx-font-family: "Arial";
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-padding: 5px 8px;
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 6px;
+}
+
+
+
+.customer-results-list {
+    -fx-background-color: #F8F5EF;
+    -fx-border-color: #C6A15B;
+    -fx-border-width: 1px;
+    -fx-border-radius: 6px;
+    -fx-background-radius: 6px;
+}
+
+.customer-results-list .list-cell {
+    -fx-padding: 8px;
+    -fx-text-fill: #123D32;
+    -fx-font-size: 13px;
+    -fx-background-color: #F8F5EF;
+}
+
+.customer-results-list .list-cell:selected {
+    -fx-background-color: #123D32;
+    -fx-text-fill: #F8F5EF;
+}
+
+.customer-results-list .list-cell:hover {
+    -fx-background-color: #E8E0D0;
+}

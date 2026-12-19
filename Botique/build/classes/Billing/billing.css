@@ -1,0 +1,331 @@
+
+/* ==============================
+   BILLING MAIN SCREEN
+============================== */
+
+.billing-main {
+    
+     -fx-background-color: rgba(248, 245, 239, 0.94);
+    -fx-background-radius: 18px;
+    -fx-padding: 25px;
+    -fx-spacing: 20px;
+    -fx-alignment: TOP-LEFT;
+  
+}
+
+.billing-title {
+    -fx-text-fill: #123D32;
+    -fx-font-family: "Arial";
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+}
+
+.billing-subtitle {
+    -fx-text-fill: #64766D;
+    -fx-font-family: "Arial";
+    -fx-font-size: 13px;
+}
+
+/* ==============================
+   SUMMARY CARDS
+============================== */
+
+.inventory-summary-card {
+    -fx-background-color: rgba(248, 245, 239, 0.96);
+    -fx-background-radius: 12px;
+    -fx-border-color: #D8C9A8;
+    -fx-border-radius: 12px;
+    -fx-padding: 15px;
+    -fx-spacing: 10px;
+}
+
+.inventory-card-title {
+    -fx-text-fill: #64766D;
+    -fx-font-family: "Arial";
+    -fx-font-size: 14px;
+}
+
+.inventory-card-value {
+    -fx-text-fill: #123D32;
+    -fx-font-family: "Arial";
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+}
+
+/* ==============================
+   SEARCH FIELD
+============================== */
+
+.inventory-search-field {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #D8D0C2;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-padding: 10px;
+    -fx-font-family: "Arial";
+    -fx-font-size: 14px;
+}
+
+.inventory-search-field:focused {
+    -fx-border-color: #C6A15B;
+}
+
+/* ==============================
+   BUTTONS
+============================== */
+
+.dashboard-button,
+.search-button {
+    -fx-background-color: #123D32;
+    -fx-text-fill: #F8F5EF;
+    -fx-font-family: "Arial";
+    -fx-font-weight: bold;
+    -fx-background-radius: 9px;
+    -fx-cursor: hand;
+}
+
+.dashboard-button:hover,
+.search-button:hover {
+    -fx-background-color: #1C5948;
+}
+
+.add-product-button {
+    -fx-background-color: #123D32;
+    -fx-text-fill: #F8F5EF;
+    -fx-font-family: "Arial";
+    -fx-font-weight: bold;
+    -fx-background-radius: 9px;
+    -fx-cursor: hand;
+}
+
+.add-product-button:hover {
+    -fx-background-color: #1C5948;
+}
+
+/* ==============================
+   BILLING TABLE
+============================== */
+
+.inventory-table {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 12px;
+    -fx-border-color: #E5DED0;
+    -fx-border-radius: 12px;
+}
+
+.inventory-table .column-header-background {
+    -fx-background-color: #E9E1D3;
+}
+
+.inventory-table .column-header {
+    -fx-background-color: #E9E1D3;
+    -fx-border-color: #D8D0C2;
+}
+
+.inventory-table .column-header .label {
+    -fx-text-fill: #123D32;
+    -fx-font-family: "Arial";
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+}
+
+/* ==============================
+   FOOTER / PAGINATION
+============================== */
+
+.inventory-footer-label {
+    -fx-text-fill: #ffffff;
+    -fx-font-family: "Arial";
+    -fx-font-size: 13px;
+}
+
+.pagination-button {
+    -fx-background-color: #FFFFFF;
+    -fx-text-fill: #123D32;
+    -fx-border-color: #D8D0C2;
+    -fx-background-radius: 7px;
+    -fx-border-radius: 7px;
+    -fx-cursor: hand;
+}
+
+.pagination-current {
+    -fx-text-fill: #123D32;
+    -fx-font-family: "Arial";
+    -fx-font-weight: bold;
+}
+
+/* ==============================
+   SIDEBAR
+============================== */
+
+.sidebar {
+    -fx-background-color: #123D32;
+    -fx-padding: 12px;
+    -fx-spacing: 7px;
+    -fx-alignment: TOP-CENTER;
+}
+
+.sidebar-button {
+    -fx-background-color: #1C493D;
+    -fx-text-fill: #F8F5EF;
+    -fx-font-family: "Arial";
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 8px 18px;
+    -fx-background-radius: 10px;
+    -fx-border-color: #356354;
+    -fx-border-radius: 10px;
+    -fx-cursor: hand;
+}
+
+.sidebar-button:hover {
+    -fx-background-color: #285747;
+    -fx-text-fill: #C6A15B;
+    -fx-border-color: #C6A15B;
+}
+
+.sidebar-active {
+    -fx-background-color: #C6A15B;
+    -fx-text-fill: #123D32;
+    -fx-font-family: "Arial";
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 10px;
+    -fx-padding: 8px 18px;
+    -fx-alignment: CENTER_LEFT;
+}
+
+.logout-button {
+    -fx-background-color: #8B3A3A;
+    -fx-text-fill: #F8F5EF;
+    -fx-font-family: "Arial";
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 8px 18px;
+    -fx-background-radius: 10px;
+}
+
+.sidebar-title {
+    -fx-text-fill: #F8F5EF;
+    -fx-font-family: "Georgia";
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+}
+
+
+
+/* ==============================
+   BILLING POPUP FORM
+============================== */
+
+.add-product-main {
+    -fx-background-color: rgba(248, 245, 239, 0.97);
+    -fx-background-radius: 16px;
+    -fx-padding: 25px;
+    -fx-spacing: 18px;
+}
+
+.product-popup-title {
+    -fx-text-fill: #123D32;
+    -fx-font-family: "Arial";
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+}
+
+.product-popup-subtitle {
+    -fx-text-fill: #64766D;
+    -fx-font-family: "Arial";
+    -fx-font-size: 13px;
+}
+
+.product-section-title {
+    -fx-text-fill: #123D32;
+    -fx-font-family: "Arial";
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+
+.product-form-grid {
+    -fx-background-color: transparent;
+}
+
+.product-form-label {
+    -fx-text-fill: #52635A;
+    -fx-font-family: "Arial";
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.product-form-field {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #D8D0C2;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-padding: 9px;
+    -fx-font-family: "Arial";
+    -fx-font-size: 13px;
+}
+
+.product-form-field:focused {
+    -fx-border-color: #C6A15B;
+}
+
+.product-description-field {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #D8D0C2;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-font-family: "Arial";
+    -fx-font-size: 13px;
+}
+
+.product-description-field:focused {
+    -fx-border-color: #C6A15B;
+}
+
+.product-cancel-button {
+    -fx-background-color: #FFFFFF;
+    -fx-text-fill: #123D32;
+    -fx-border-color: #D8D0C2;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-font-family: "Arial";
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+.product-save-button {
+    -fx-background-color: #123D32;
+    -fx-text-fill: #F8F5EF;
+    -fx-background-radius: 8px;
+    -fx-font-family: "Arial";
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+.product-save-button:hover {
+    -fx-background-color: #1C5948;
+}
+
+
+
+/* ==============================
+   VIEW INVOICE DETAILS
+============================== */
+
+.product-view-value {
+    -fx-text-fill: #123D32;
+    -fx-font-family: "Arial";
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-color: rgba(255, 255, 255, 0.85);
+    -fx-background-radius: 8px;
+    -fx-padding: 10px 12px;
+    -fx-border-color: #E5DED0;
+    -fx-border-radius: 8px;
+    -fx-min-width: 220px;
+-fx-pref-width: 260px;
+-fx-wrap-text: true;
+}

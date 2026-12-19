@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.net.URL?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane prefHeight="760.0" prefWidth="1360.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Inventory.InventoryController">
+
+    <stylesheets>
+        <URL value="@inventory.css" />
+    </stylesheets>
+
+    <!-- Background -->
+    <ImageView fitHeight="760.0" fitWidth="1360.0" preserveRatio="false" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+        <image>
+            <Image url="@AvanthiAadhi_AllScreens_Background_1360x760%20(1).png" />
+        </image>
+    </ImageView>
+
+    <!-- Sidebar -->
+    <VBox alignment="TOP_CENTER" opacity="0.9" prefHeight="760.0" prefWidth="245.0" spacing="8.0" styleClass="sidebar" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.topAnchor="0.0">
+
+        <padding>
+            <Insets bottom="20.0" left="15.0" right="15.0" top="20.0" />
+        </padding>
+
+        <ImageView fitHeight="130.0" fitWidth="180.0" preserveRatio="true">
+            <image>
+                <Image url="@logo.png" />
+            </image>
+        </ImageView>
+
+        <Label styleClass="sidebar-title" text="AvanthiAadhi" />
+
+        <Region VBox.vgrow="ALWAYS" />
+
+        <Button onAction="#handleDashboard" prefHeight="40.0" prefWidth="215.0" styleClass="sidebar-button" text="Dashboard" />
+
+        <Button onAction="#handleCustomers" prefHeight="40.0" prefWidth="215.0" styleClass="sidebar-button" text="Customers" />
+
+        <Button onAction="#handleMeasurements" prefHeight="40.0" prefWidth="215.0" styleClass="sidebar-button" text="Measurements" />
+
+        <Button onAction="#handleTailoring" prefHeight="40.0" prefWidth="215.0" styleClass="sidebar-button" text="Tailoring" />
+
+        <Button prefHeight="40.0" prefWidth="215.0" styleClass="sidebar-active" text="Inventory" />
+
+        <Button onAction="#handleOrders" prefHeight="40.0" prefWidth="215.0" styleClass="sidebar-button" text="Orders" />
+
+        <Button onAction="#handleBilling" prefHeight="40.0" prefWidth="215.0" styleClass="sidebar-button" text="Billing" />
+
+        <Button onAction="#handleReports" prefHeight="40.0" prefWidth="215.0" styleClass="sidebar-button" text="Reports" />
+
+        <Button onAction="#handleSettings" prefHeight="40.0" prefWidth="215.0" styleClass="sidebar-button" text="Settings" />
+
+        <Button onAction="#handleLogout" prefHeight="45.0" prefWidth="215.0" styleClass="logout-button" text="Logout" />
+    </VBox>
+
+    <!-- Main Content -->
+    <VBox spacing="22.0" styleClass="inventory-main" AnchorPane.bottomAnchor="25.0" AnchorPane.leftAnchor="275.0" AnchorPane.rightAnchor="35.0" AnchorPane.topAnchor="30.0">
+
+        <!-- Header -->
+        <HBox alignment="CENTER_LEFT" spacing="15.0">
+
+            <VBox spacing="5.0">
+                <Label styleClass="inventory-title" text="Category Management" />
+
+                <Label styleClass="inventory-subtitle" text="Manage your inventory product categories" />
+            </VBox>
+
+            <Region HBox.hgrow="ALWAYS" />
+
+            <Button fx:id="backToInventoryButton" onAction="#handleBackToInventory" prefHeight="40.0" prefWidth="130.0" styleClass="dashboard-button" text="← Inventory" />
+        </HBox>
+
+        <!-- Search and Add -->
+        <HBox alignment="CENTER_LEFT" spacing="15.0" styleClass="category-action-row">
+
+            <TextField fx:id="categorySearchField" prefHeight="42.0" prefWidth="350.0" promptText="Search category..." styleClass="inventory-search-field" />
+
+            <Button fx:id="searchCategoryButton" onAction="#handleSearchCategory" prefHeight="42.0" prefWidth="105.0" styleClass="search-button" text="Search" />
+
+            <Region HBox.hgrow="ALWAYS" />
+
+            <Button fx:id="addCategoryButton" onAction="#handleAddCategory" prefHeight="42.0" prefWidth="165.0" styleClass="add-product-button" text="+ Add Category" />
+        </HBox>
+
+        <!-- Category Table -->
+        <TableView fx:id="categoryTable" styleClass="inventory-table" VBox.vgrow="ALWAYS">
+
+            <columns>
+                <TableColumn fx:id="categoryIdColumn" prefWidth="150.0" text="Category ID" />
+
+                <TableColumn fx:id="categoryNameColumn" prefWidth="260.0" text="Category Name" />
+
+                <TableColumn fx:id="categoryDescriptionColumn" prefWidth="390.0" text="Description" />
+
+                <TableColumn fx:id="categoryStatusColumn" prefWidth="150.0" text="Status" />
+
+                <TableColumn fx:id="categoryActionsColumn" prefWidth="180.0" text="Actions" />
+            </columns>
+        </TableView>
+
+        <!-- Footer -->
+        <HBox alignment="CENTER_RIGHT" spacing="15.0">
+
+            <Label styleClass="inventory-footer-label" text="Categories" />
+
+            <Button fx:id="previousCategoryPageButton" onAction="#handlePreviousCategoryPage" styleClass="pagination-button" text="Previous" />
+
+            <Label fx:id="categoryPageNumberLabel" styleClass="pagination-current" text="1" />
+
+            <Button fx:id="nextCategoryPageButton" onAction="#handleNextCategoryPage" styleClass="pagination-button" text="Next" />
+        </HBox>
+
+    </VBox>
+
+</AnchorPane>

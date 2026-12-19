@@ -1,0 +1,301 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane prefHeight="700.0"
+            prefWidth="760.0"
+            styleClass="add-product-main"
+            stylesheets="@orders.css"
+            xmlns="http://javafx.com/javafx/26"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="Orders.OrdersController">
+
+    <children>
+
+        <ScrollPane fitToWidth="true"
+                    fitToHeight="false"
+                    hbarPolicy="NEVER"
+                    vbarPolicy="AS_NEEDED"
+                    AnchorPane.topAnchor="15.0"
+                    AnchorPane.bottomAnchor="15.0"
+                    AnchorPane.leftAnchor="20.0"
+                    AnchorPane.rightAnchor="20.0">
+
+            <content>
+
+                <VBox spacing="18.0"
+                      fillWidth="true"
+                      style="-fx-padding: 10 15 15 15;">
+
+                    <children>
+
+                        <!-- Header -->
+                        <VBox spacing="5.0">
+                            <children>
+                                <Label styleClass="product-popup-title"
+                                       text="Create New Order" />
+
+                                <Label styleClass="product-popup-subtitle"
+                                       text="Enter customer and order details below" />
+                            </children>
+                        </VBox>
+
+                        <!-- Section Title -->
+                        <Label styleClass="product-section-title"
+                               text="Order Information" />
+
+                        <!-- Order Form -->
+                        <GridPane hgap="20.0"
+                                  styleClass="product-form-grid"
+                                  vgap="12.0">
+
+                            <columnConstraints>
+                                <ColumnConstraints percentWidth="50.0" />
+                                <ColumnConstraints percentWidth="50.0" />
+                            </columnConstraints>
+
+                            <children>
+
+                                <Label styleClass="product-form-label"
+                                       text="Order Category"
+                                       GridPane.columnIndex="0"
+                                       GridPane.rowIndex="0" />
+
+                                <ComboBox fx:id="orderCategoryComboBox"
+                                          maxWidth="Infinity"
+                                          promptText="Select order category"
+                                          styleClass="product-form-field"
+                                          GridPane.columnIndex="0"
+                                          GridPane.columnSpan="2"
+                                          GridPane.rowIndex="1" />
+
+                                <Label styleClass="product-form-label"
+                                       text="Customer Name"
+                                       GridPane.columnIndex="0"
+                                       GridPane.rowIndex="2" />
+
+                                <ComboBox fx:id="customerComboBox"
+                                          maxWidth="Infinity"
+                                          promptText="Select customer"
+                                          styleClass="product-form-field"
+                                          GridPane.columnIndex="0"
+                                          GridPane.rowIndex="3" />
+
+                                <Label styleClass="product-form-label"
+                                       text="Order Date"
+                                       GridPane.columnIndex="1"
+                                       GridPane.rowIndex="2" />
+
+                                <DatePicker fx:id="orderDatePicker"
+                                            maxWidth="Infinity"
+                                            promptText="Select order date"
+                                            styleClass="product-form-field"
+                                            GridPane.columnIndex="1"
+                                            GridPane.rowIndex="3" />
+
+                                <Label styleClass="product-form-label"
+                                       text="Delivery Date"
+                                       GridPane.columnIndex="0"
+                                       GridPane.rowIndex="4" />
+
+                                <DatePicker fx:id="deliveryDatePicker"
+                                            maxWidth="Infinity"
+                                            promptText="Select delivery date"
+                                            styleClass="product-form-field"
+                                            GridPane.columnIndex="0"
+                                            GridPane.rowIndex="5" />
+
+                                <Label styleClass="product-form-label"
+                                       text="Order Type"
+                                       GridPane.columnIndex="1"
+                                       GridPane.rowIndex="4" />
+
+                                <ComboBox fx:id="orderTypeComboBox"
+                                          maxWidth="Infinity"
+                                          promptText="Select order type"
+                                          styleClass="product-form-field"
+                                          GridPane.columnIndex="1"
+                                          GridPane.rowIndex="5" />
+
+                                <Label styleClass="product-form-label"
+                                       text="Order Status"
+                                       GridPane.columnIndex="0"
+                                       GridPane.rowIndex="6" />
+
+                                <ComboBox fx:id="orderStatusComboBox"
+                                          maxWidth="Infinity"
+                                          promptText="Select status"
+                                          styleClass="product-form-field"
+                                          GridPane.columnIndex="0"
+                                          GridPane.rowIndex="7" />
+
+                                <Label styleClass="product-form-label"
+                                       text="Advance Amount"
+                                       GridPane.columnIndex="1"
+                                       GridPane.rowIndex="6" />
+
+                                <TextField fx:id="advanceAmountField"
+                                           promptText="Enter advance amount"
+                                           styleClass="product-form-field"
+                                           GridPane.columnIndex="1"
+                                           GridPane.rowIndex="7" />
+
+                                <Label styleClass="product-form-label"
+                                       text="Total Amount"
+                                       GridPane.columnIndex="0"
+                                       GridPane.rowIndex="8" />
+
+                                <TextField fx:id="totalAmountField"
+                                           promptText="Enter total amount"
+                                           styleClass="product-form-field"
+                                           GridPane.columnIndex="0"
+                                           GridPane.rowIndex="9" />
+
+                                <Label styleClass="product-form-label"
+                                       text="Order Description"
+                                       GridPane.columnIndex="0"
+                                       GridPane.columnSpan="2"
+                                       GridPane.rowIndex="10" />
+
+                                <TextArea fx:id="orderDescriptionArea"
+                                          prefRowCount="2"
+                                          promptText="Enter order requirements or special instructions"
+                                          styleClass="product-description-field"
+                                          wrapText="true"
+                                          GridPane.columnIndex="0"
+                                          GridPane.columnSpan="2"
+                                          GridPane.rowIndex="11" />
+
+                            </children>
+
+                            <rowConstraints>
+                                <RowConstraints />
+                                <RowConstraints />
+                                <RowConstraints />
+                                <RowConstraints />
+                                <RowConstraints />
+                                <RowConstraints />
+                                <RowConstraints />
+                                <RowConstraints />
+                                <RowConstraints />
+                                <RowConstraints />
+                                <RowConstraints />
+                                <RowConstraints />
+                            </rowConstraints>
+
+                        </GridPane>
+
+                        <!-- Product Selection -->
+                        <VBox fx:id="productSelectionSection"
+                              spacing="10.0">
+
+                            <children>
+
+                                <Label text="Select Products / Materials"
+                                       styleClass="product-section-title" />
+
+                                <HBox spacing="10.0"
+                                      alignment="CENTER_LEFT">
+
+                                    <ComboBox fx:id="productComboBox"
+                                              promptText="Select inventory product"
+                                              maxWidth="Infinity"
+                                              HBox.hgrow="ALWAYS"
+                                              styleClass="product-form-field" />
+
+                                    <TextField fx:id="productQuantityField"
+                                               promptText="Quantity"
+                                               prefWidth="100.0"
+                                               styleClass="product-form-field" />
+
+                                    <Button fx:id="addProductButton"
+                                            text="Add"
+                                            onAction="#handleAddProduct"
+                                            styleClass="product-save-button" />
+
+                                </HBox>
+
+                                <TableView fx:id="orderItemsTable"
+                                           prefHeight="150.0"
+                                           minHeight="150.0">
+
+                                    <columns>
+
+                                        <TableColumn fx:id="itemProductColumn"
+                                                     text="Product"
+                                                     prefWidth="180.0" />
+
+                                        <TableColumn fx:id="itemQuantityColumn"
+                                                     text="Quantity"
+                                                     prefWidth="90.0" />
+
+                                        <TableColumn fx:id="itemPriceColumn"
+                                                     text="Unit Price"
+                                                     prefWidth="110.0" />
+
+                                        <TableColumn fx:id="itemTotalColumn"
+                                                     text="Line Total"
+                                                     prefWidth="110.0" />
+
+                                    </columns>
+
+                                </TableView>
+
+                                <HBox alignment="CENTER_RIGHT">
+                                    <children>
+                                        <Button fx:id="removeProductButton"
+                                                text="Remove Selected"
+                                                onAction="#handleRemoveProduct"
+                                                styleClass="product-cancel-button" />
+                                    </children>
+                                </HBox>
+
+                            </children>
+
+                        </VBox>
+
+                        <!-- Action Buttons -->
+                        <HBox alignment="CENTER_RIGHT"
+                              spacing="12.0">
+
+                            <children>
+
+                                <Button fx:id="cancelOrderButton"
+                                        onAction="#handleCancelOrder"
+                                        styleClass="product-cancel-button"
+                                        text="Cancel" />
+
+                                <Button fx:id="saveOrderButton"
+                                        onAction="#handleSaveOrder"
+                                        styleClass="product-save-button"
+                                        text="Create Order" />
+
+                            </children>
+
+                        </HBox>
+
+                    </children>
+
+                </VBox>
+
+            </content>
+
+        </ScrollPane>
+
+    </children>
+
+</AnchorPane>

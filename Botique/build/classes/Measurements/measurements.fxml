@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane prefHeight="760.0"
+            prefWidth="1360.0"
+            stylesheets="@measurements.css"
+            xmlns="http://javafx.com/javafx/26"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="Measurements.MeasurementsController">
+
+    <children>
+
+        <!-- Background -->
+        <ImageView fitHeight="760.0"
+                   fitWidth="1360.0"
+                   pickOnBounds="true"
+                   preserveRatio="false"
+                   AnchorPane.bottomAnchor="0.0"
+                   AnchorPane.leftAnchor="0.0"
+                   AnchorPane.rightAnchor="0.0"
+                   AnchorPane.topAnchor="0.0">
+            <image>
+                <Image url="@AvanthiAadhi_AllScreens_Background_1360x760%20(1).png"/>
+            </image>
+        </ImageView>
+
+        <!-- Sidebar -->
+        <VBox alignment="TOP_CENTER"
+              opacity="0.9"
+              prefWidth="245.0"
+              spacing="8.0"
+              styleClass="sidebar"
+              AnchorPane.bottomAnchor="0.0"
+              AnchorPane.leftAnchor="0.0"
+              AnchorPane.rightAnchor="1100.0"
+              AnchorPane.topAnchor="0.0">
+
+            <children>
+
+                <ImageView fitHeight="150.0"
+                           fitWidth="180.0"
+                           pickOnBounds="true"
+                           preserveRatio="true">
+                    <image>
+                        <Image url="@logo.png"/>
+                    </image>
+                </ImageView>
+
+                <Label styleClass="sidebar-title"
+                       text="AvanthiAadhi"/>
+
+                <Button onAction="#handleDashboard"
+                        prefHeight="40.0"
+                        prefWidth="215.0"
+                        styleClass="sidebar-button"
+                        text="Dashboard"/>
+
+                <Button onAction="#handleCustomers"
+                        prefHeight="40.0"
+                        prefWidth="215.0"
+                        styleClass="sidebar-button"
+                        text="Customers"/>
+
+                <Button prefHeight="40.0"
+                        prefWidth="215.0"
+                        styleClass="sidebar-active"
+                        text="Measurements"/>
+
+                <Button onAction="#handleTailoring"
+                        prefHeight="40.0"
+                        prefWidth="215.0"
+                        styleClass="sidebar-button"
+                        text="Tailoring"/>
+
+                <Button onAction="#handleInventory"
+                        prefHeight="40.0"
+                        prefWidth="215.0"
+                        styleClass="sidebar-button"
+                        text="Inventory"/>
+
+                <Button onAction="#handleOrders"
+                        prefHeight="40.0"
+                        prefWidth="215.0"
+                        styleClass="sidebar-button"
+                        text="Orders"/>
+
+                <Button onAction="#handleBilling"
+                        prefHeight="40.0"
+                        prefWidth="215.0"
+                        styleClass="sidebar-button"
+                        text="Billing"/>
+
+                <Button onAction="#handleReports"
+                        prefHeight="40.0"
+                        prefWidth="215.0"
+                        styleClass="sidebar-button"
+                        text="Reports"/>
+
+                <Button onAction="#handleSettings"
+                        prefHeight="40.0"
+                        prefWidth="215.0"
+                        styleClass="sidebar-button"
+                        text="Settings"/>
+
+                <Button onAction="#handleLogout"
+                        prefHeight="40.0"
+                        prefWidth="215.0"
+                        styleClass="logout-button"
+                        text="Logout"/>
+
+            </children>
+        </VBox>
+
+        <!-- Main Content -->
+        <VBox spacing="20.0"
+              styleClass="measurement-main"
+              AnchorPane.bottomAnchor="25.0"
+              AnchorPane.leftAnchor="275.0"
+              AnchorPane.rightAnchor="35.0"
+              AnchorPane.topAnchor="30.0">
+
+            <padding>
+                <Insets bottom="25.0"
+                        left="25.0"
+                        right="25.0"
+                        top="25.0"/>
+            </padding>
+
+            <children>
+
+                <!-- Header -->
+                <HBox alignment="CENTER_LEFT"
+                      prefHeight="70.0"
+                      spacing="15.0"
+                      styleClass="measurement-header">
+
+                    <children>
+
+                        <Label styleClass="measurement-title"
+                               text="Measurement Management"/>
+
+                        <Region HBox.hgrow="ALWAYS"/>
+
+                        <Button mnemonicParsing="false"
+                                onAction="#handleAddMeasurement"
+                                styleClass="add-measurement-button"
+                                text="+ Add Measurement"/>
+
+                    </children>
+                </HBox>
+
+                <!-- Search -->
+                <HBox alignment="CENTER_LEFT"
+                      prefHeight="60.0"
+                      spacing="15.0"
+                      styleClass="measurement-search-row">
+
+                    <children>
+
+                        <TextField fx:id="searchField"
+                                   prefHeight="42.0"
+                                   prefWidth="450.0"
+                                   promptText="Search by customer name or measurement ID..."
+                                   styleClass="measurement-search-field"/>
+
+                        <Button mnemonicParsing="false"
+                                onAction="#handleSearch"
+                                prefHeight="42.0"
+                                prefWidth="110.0"
+                                styleClass="search-button"
+                                text="Search"/>
+
+                    </children>
+                </HBox>
+
+                <!-- Measurements Table -->
+                <TableView fx:id="measurementTable"
+                           prefHeight="480.0"
+                           styleClass="measurement-table">
+
+                    <columns>
+
+                        <TableColumn fx:id="measurementIdColumn"
+                                     prefWidth="105.0"
+                                     text="Measurement ID"/>
+
+                        <TableColumn fx:id="measurementCustomerColumn"
+                                     prefWidth="170.0"
+                                     text="Customer Name"/>
+
+                        <TableColumn fx:id="measurementDateColumn"
+                                     prefWidth="125.0"
+                                     text="Date"/>
+
+                        <TableColumn fx:id="bustColumn"
+                                     prefWidth="85.0"
+                                     text="Bust (cm)"/>
+
+                        <TableColumn fx:id="waistColumn"
+                                     prefWidth="85.0"
+                                     text="Waist (cm)"/>
+
+                        <TableColumn fx:id="hipColumn"
+                                     prefWidth="85.0"
+                                     text="Hip (cm)"/>
+
+                        <TableColumn fx:id="shoulderColumn"
+                                     prefWidth="100.0"
+                                     text="Shoulder (cm)"/>
+
+                        <TableColumn fx:id="sleeveColumn"
+                                     prefWidth="85.0"
+                                     text="Sleeve (cm)"/>
+
+                        <TableColumn fx:id="measurementActionsColumn"
+                                     prefWidth="190.0"
+                                     text="Actions"/>
+
+                    </columns>
+
+                </TableView>
+
+            </children>
+        </VBox>
+
+    </children>
+</AnchorPane>

@@ -1,0 +1,395 @@
+
+/* ==============================
+   ORDERS MAIN SCREEN
+============================== */
+
+.orders-main {
+    -fx-background-color: rgba(248, 245, 239, 0.94);
+    -fx-background-radius: 18px;
+    -fx-padding: 25px;
+    -fx-spacing: 20px;
+    -fx-alignment: TOP-LEFT;
+}
+
+.orders-title {
+    -fx-text-fill: #123D32;
+    -fx-font-family: "Arial";
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+}
+
+.orders-subtitle {
+    -fx-text-fill: #64766D;
+    -fx-font-family: "Arial";
+    -fx-font-size: 13px;
+}
+
+
+/* ==============================
+   SUMMARY CARDS
+============================== */
+
+.inventory-summary-card {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 14px;
+    -fx-border-color: #E5DED0;
+    -fx-border-radius: 14px;
+    -fx-padding: 18px;
+    -fx-spacing: 12px;
+}
+
+.inventory-card-title {
+    -fx-text-fill: #66736C;
+    -fx-font-family: "Arial";
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+}
+
+.inventory-card-value {
+    -fx-text-fill: #123D32;
+    -fx-font-family: "Arial";
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+}
+
+
+/* ==============================
+   SEARCH FIELD
+============================== */
+
+.inventory-search-field {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #D8D0C2;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-padding: 10px;
+    -fx-font-family: "Arial";
+    -fx-font-size: 14px;
+}
+
+.inventory-search-field:focused {
+    -fx-border-color: #C6A15B;
+}
+
+
+/* ==============================
+   BUTTONS
+============================== */
+
+.dashboard-button,
+.search-button {
+    -fx-background-color: #123D32;
+    -fx-text-fill: #F8F5EF;
+    -fx-font-family: "Arial";
+    -fx-font-weight: bold;
+    -fx-background-radius: 9px;
+    -fx-cursor: hand;
+}
+
+.dashboard-button:hover,
+.search-button:hover {
+    -fx-background-color: #1C5948;
+}
+
+.add-product-button {
+    -fx-background-color: #123D32;
+    -fx-text-fill: #F8F5EF;
+    -fx-font-family: "Arial";
+    -fx-font-weight: bold;
+    -fx-background-radius: 9px;
+    -fx-cursor: hand;
+}
+
+.add-product-button:hover {
+    -fx-background-color: #1C5948;
+}
+
+
+/* ==============================
+   ORDERS TABLE
+============================== */
+
+.inventory-table {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 12px;
+    -fx-border-color: #E5DED0;
+    -fx-border-radius: 12px;
+}
+
+.inventory-table .column-header-background {
+    -fx-background-color: #E9E1D3;
+}
+
+.inventory-table .column-header {
+    -fx-background-color: #E9E1D3;
+    -fx-border-color: #D8D0C2;
+}
+
+.inventory-table .column-header .label {
+    -fx-text-fill: #123D32;
+    -fx-font-family: "Arial";
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+}
+
+.inventory-table .table-row-cell {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: transparent transparent #E5DED0 transparent;
+}
+
+.inventory-table .table-row-cell:selected {
+    -fx-background-color: #E8EFEA;
+}
+
+.inventory-table .table-row-cell:selected .text {
+    -fx-fill: #123D32;
+}
+
+
+/* ==============================
+   FOOTER / PAGINATION
+============================== */
+
+.inventory-footer-label {
+    -fx-text-fill: #123D32;
+    -fx-font-family: "Arial";
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.pagination-button {
+    -fx-background-color: #FFFFFF;
+    -fx-text-fill: #123D32;
+    -fx-border-color: #D8D0C2;
+    -fx-background-radius: 7px;
+    -fx-border-radius: 7px;
+    -fx-cursor: hand;
+}
+
+.pagination-current {
+    -fx-text-fill: #123D32;
+    -fx-font-family: "Arial";
+    -fx-font-weight: bold;
+}
+
+
+/* ==============================
+   SIDEBAR
+============================== */
+
+.sidebar {
+    -fx-background-color: #123D32;
+    -fx-padding: 12px;
+    -fx-spacing: 7px;
+    -fx-alignment: TOP-CENTER;
+}
+
+.sidebar-button {
+    -fx-background-color: #1C493D;
+    -fx-text-fill: #F8F5EF;
+    -fx-font-family: "Arial";
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 8px 18px;
+    -fx-background-radius: 10px;
+    -fx-border-color: #356354;
+    -fx-border-radius: 10px;
+    -fx-cursor: hand;
+}
+
+.sidebar-button:hover {
+    -fx-background-color: #285747;
+    -fx-text-fill: #C6A15B;
+    -fx-border-color: #C6A15B;
+}
+
+.sidebar-active {
+    -fx-background-color: #C6A15B;
+    -fx-text-fill: #123D32;
+    -fx-font-family: "Arial";
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 10px;
+    -fx-padding: 8px 18px;
+    -fx-alignment: CENTER_LEFT;
+}
+
+.logout-button {
+    -fx-background-color: #8B3A3A;
+    -fx-text-fill: #F8F5EF;
+    -fx-font-family: "Arial";
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 8px 18px;
+    -fx-background-radius: 10px;
+}
+
+.sidebar-title {
+    -fx-text-fill: #F8F5EF;
+    -fx-font-family: "Georgia";
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+}
+
+.orders-title {
+    -fx-text-fill: #123D32;
+    -fx-font-family: "Arial";
+    -fx-font-size: 25px;
+    -fx-font-weight: bold;
+}
+
+.orders-subtitle {
+    -fx-text-fill: #64766D;
+    -fx-font-family: "Arial";
+    -fx-font-size: 13px;
+}
+
+.inventory-summary-card {
+    -fx-background-color: rgba(248, 245, 239, 0.96);
+    -fx-background-radius: 12px;
+    -fx-border-color: #D8C9A8;
+    -fx-border-radius: 12px;
+    -fx-padding: 15px;
+    -fx-spacing: 10px;
+}
+
+.inventory-card-title {
+    -fx-text-fill: #64766D;
+    -fx-font-family: "Arial";
+    -fx-font-size: 14px;
+}
+
+.inventory-card-value {
+    -fx-text-fill: #123D32;
+    -fx-font-family: "Arial";
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+}
+
+/* Shared orders controls */
+.orders-main .inventory-search-field {
+    -fx-background-radius: 8px;
+}
+
+.orders-main .add-product-button {
+    -fx-background-color: #123D32;
+    -fx-text-fill: #F8F5EF;
+    -fx-background-radius: 8px;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+.orders-main .add-product-button:hover {
+    -fx-background-color: #1C493D;
+}
+
+
+
+/* ===== ADD ORDER POPUP ===== */
+
+.add-product-main {
+    -fx-background-color: #F8F5EF;
+    -fx-background-radius: 18px;
+    -fx-padding: 25px;
+}
+
+.product-popup-title {
+    -fx-font-family: "Arial";
+    -fx-font-size: 25px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #123D32;
+}
+
+.product-popup-subtitle {
+    -fx-font-family: "Arial";
+    -fx-font-size: 13px;
+    -fx-text-fill: #77736B;
+}
+
+.product-section-title {
+    -fx-font-family: "Arial";
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1C493D;
+    -fx-padding: 5px 0 5px 0;
+}
+
+.product-form-grid {
+    -fx-padding: 8px 0 5px 0;
+}
+
+.product-form-label {
+    -fx-font-family: "Arial";
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #294A40;
+}
+
+.product-form-field {
+    -fx-background-color: white;
+    -fx-background-radius: 7px;
+    -fx-border-color: #D8D2C5;
+    -fx-border-radius: 7px;
+    -fx-border-width: 1px;
+    -fx-font-family: "Arial";
+    -fx-font-size: 13px;
+    -fx-pref-height: 38px;
+}
+
+.product-form-field:focused {
+    -fx-border-color: #C6A15B;
+    -fx-border-width: 1.5px;
+}
+
+.product-description-field {
+    -fx-background-color: white;
+    -fx-background-radius: 7px;
+    -fx-border-color: #D8D2C5;
+    -fx-border-radius: 7px;
+    -fx-font-family: "Arial";
+    -fx-font-size: 13px;
+}
+
+.product-description-field .content {
+    -fx-background-color: white;
+    -fx-background-radius: 7px;
+}
+
+.product-description-field:focused {
+    -fx-border-color: #C6A15B;
+}
+
+.product-cancel-button {
+    -fx-background-color: #EAE5DB;
+    -fx-text-fill: #294A40;
+    -fx-font-family: "Arial";
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 7px;
+    -fx-pref-width: 100px;
+    -fx-pref-height: 38px;
+    -fx-cursor: hand;
+}
+
+.product-cancel-button:hover {
+    -fx-background-color: #DDD6C9;
+}
+
+.product-save-button {
+    -fx-background-color: #123D32;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-family: "Arial";
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 7px;
+    -fx-pref-width: 125px;
+    -fx-pref-height: 38px;
+    -fx-cursor: hand;
+}
+
+.product-save-button:hover {
+    -fx-background-color: #1C493D;
+}
+

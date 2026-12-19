@@ -1,0 +1,329 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane prefHeight="700.0"
+            prefWidth="720.0"
+            xmlns="http://javafx.com/javafx/26"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="Tailoring.TailoringController"
+            stylesheets="@tailoring.css">
+
+    <children>
+
+        <ScrollPane fitToWidth="true"
+                    hbarPolicy="NEVER"
+                    vbarPolicy="AS_NEEDED"
+                    AnchorPane.topAnchor="0.0"
+                    AnchorPane.bottomAnchor="0.0"
+                    AnchorPane.leftAnchor="0.0"
+                    AnchorPane.rightAnchor="0.0">
+
+            <content>
+
+                <VBox spacing="14.0"
+                      styleClass="tailoring-popup-main">
+
+                    <children>
+
+                        <!-- HEADER -->
+                        <VBox spacing="5.0">
+                            <children>
+                                <Label text="Assign Tailoring Work"
+                                       styleClass="tailoring-popup-title"/>
+
+                                <Label text="Assign a tailor and manage garment work details"
+                                       styleClass="tailoring-popup-subtitle"/>
+                            </children>
+                        </VBox>
+
+                        <!-- ORDER DETAILS -->
+                        <VBox spacing="10.0"
+                              styleClass="tailoring-popup-card">
+
+                            <children>
+
+                                <Label text="Order Details"
+                                       styleClass="tailoring-popup-section-title"/>
+
+                                <GridPane hgap="15.0" vgap="10.0">
+
+                                    <columnConstraints>
+                                        <ColumnConstraints percentWidth="50.0"
+                                                           hgrow="ALWAYS"/>
+                                        <ColumnConstraints percentWidth="50.0"
+                                                           hgrow="ALWAYS"/>
+                                    </columnConstraints>
+
+                                    <children>
+
+                                        <!-- CUSTOMER SEARCH -->
+                                        <VBox spacing="5.0"
+                                              GridPane.columnIndex="0"
+                                              GridPane.rowIndex="0">
+
+                                            <children>
+
+                                                <Label text="Search Customer"
+                                                       styleClass="tailoring-form-label"/>
+
+                                                <TextField fx:id="customerSearchField"
+                                                           promptText="Name or phone number"
+                                                           styleClass="tailoring-form-field"/>
+
+                                                <ListView fx:id="customerResultsList"
+                                                          minHeight="110.0"
+                                                          prefHeight="110.0"
+                                                          maxHeight="110.0"
+                                                          visible="false"
+                                                          managed="false"
+                                                          styleClass="customer-results-list"/>
+
+                                                <Label text="Selected Customer"
+                                                       styleClass="tailoring-form-label"/>
+
+                                                <Label fx:id="selectedCustomerLabel"
+                                                       text="No customer selected"
+                                                       wrapText="true"
+                                                       styleClass="tailoring-popup-subtitle"/>
+
+                                            </children>
+                                        </VBox>
+
+                                        <!-- ORDER ID -->
+                                        <VBox spacing="5.0"
+                                              GridPane.columnIndex="1"
+                                              GridPane.rowIndex="0">
+
+                                            <children>
+
+                                                <Label text="Order ID"
+                                                       styleClass="tailoring-form-label"/>
+
+                                                <ComboBox fx:id="orderComboBox"
+                                                          promptText="Select order"
+                                                          maxWidth="Infinity"
+                                                          styleClass="tailoring-form-field"/>
+
+                                            </children>
+                                        </VBox>
+
+                                        <!-- CUSTOMER NAME -->
+                                        <VBox spacing="5.0"
+                                              GridPane.columnIndex="0"
+                                              GridPane.rowIndex="1">
+
+                                            <children>
+
+                                                <Label text="Customer Name"
+                                                       styleClass="tailoring-form-label"/>
+
+                                                <TextField fx:id="customerNameField"
+                                                           promptText="Customer name"
+                                                           editable="false"
+                                                           styleClass="tailoring-form-field"/>
+
+                                            </children>
+                                        </VBox>
+
+                                        <!-- MEASUREMENT -->
+                                        <VBox spacing="5.0"
+                                              GridPane.columnIndex="1"
+                                              GridPane.rowIndex="1">
+
+                                            <children>
+
+                                                <Label text="Customer Measurement"
+                                                       styleClass="tailoring-form-label"/>
+
+                                                <ComboBox fx:id="measurementComboBox"
+                                                          promptText="Select measurement"
+                                                          maxWidth="Infinity"
+                                                          styleClass="tailoring-form-field"/>
+
+                                            </children>
+                                        </VBox>
+
+                                        <!-- GARMENT TYPE -->
+                                        <VBox spacing="5.0"
+                                              GridPane.columnIndex="0"
+                                              GridPane.rowIndex="2">
+
+                                            <children>
+
+                                                <Label text="Garment Type"
+                                                       styleClass="tailoring-form-label"/>
+
+                                                <ComboBox fx:id="garmentTypeComboBox"
+                                                          promptText="Select garment"
+                                                          maxWidth="Infinity"
+                                                          styleClass="tailoring-form-field"/>
+
+                                            </children>
+                                        </VBox>
+
+                                        <!-- ASSIGNED TAILOR -->
+                                        <VBox spacing="5.0"
+                                              GridPane.columnIndex="1"
+                                              GridPane.rowIndex="2">
+
+                                            <children>
+
+                                                <Label text="Assigned Tailor"
+                                                       styleClass="tailoring-form-label"/>
+
+                                                <ComboBox fx:id="tailorComboBox"
+                                                          promptText="Select tailor"
+                                                          maxWidth="Infinity"
+                                                          styleClass="tailoring-form-field"/>
+
+                                            </children>
+                                        </VBox>
+
+                                    </children>
+                                </GridPane>
+
+                            </children>
+                        </VBox>
+
+                        <!-- WORK SCHEDULE -->
+                        <VBox spacing="10.0"
+                              styleClass="tailoring-popup-card">
+
+                            <children>
+
+                                <Label text="Work Schedule"
+                                       styleClass="tailoring-popup-section-title"/>
+
+                                <GridPane hgap="15.0" vgap="10.0">
+
+                                    <columnConstraints>
+                                        <ColumnConstraints percentWidth="50.0"
+                                                           hgrow="ALWAYS"/>
+                                        <ColumnConstraints percentWidth="50.0"
+                                                           hgrow="ALWAYS"/>
+                                    </columnConstraints>
+
+                                    <children>
+
+                                        <!-- START DATE -->
+                                        <VBox spacing="5.0"
+                                              GridPane.columnIndex="0"
+                                              GridPane.rowIndex="0">
+
+                                            <children>
+
+                                                <Label text="Start Date"
+                                                       styleClass="tailoring-form-label"/>
+
+                                                <DatePicker fx:id="startDatePicker"
+                                                            promptText="Select start date"
+                                                            maxWidth="Infinity"
+                                                            styleClass="tailoring-form-field"/>
+
+                                            </children>
+                                        </VBox>
+
+                                        <!-- DELIVERY DATE -->
+                                        <VBox spacing="5.0"
+                                              GridPane.columnIndex="1"
+                                              GridPane.rowIndex="0">
+
+                                            <children>
+
+                                                <Label text="Expected Delivery Date"
+                                                       styleClass="tailoring-form-label"/>
+
+                                                <DatePicker fx:id="deliveryDatePicker"
+                                                            promptText="Select delivery date"
+                                                            maxWidth="Infinity"
+                                                            styleClass="tailoring-form-field"/>
+
+                                            </children>
+                                        </VBox>
+
+                                        <!-- WORK STATUS -->
+                                        <VBox spacing="5.0"
+                                              GridPane.columnIndex="0"
+                                              GridPane.rowIndex="1">
+
+                                            <children>
+
+                                                <Label text="Work Status"
+                                                       styleClass="tailoring-form-label"/>
+
+                                                <ComboBox fx:id="workStatusComboBox"
+                                                          promptText="Select work status"
+                                                          maxWidth="Infinity"
+                                                          styleClass="tailoring-form-field"/>
+
+                                            </children>
+                                        </VBox>
+
+                                    </children>
+                                </GridPane>
+
+                            </children>
+                        </VBox>
+
+                        <!-- WORK NOTES -->
+                        <VBox spacing="7.0"
+                              styleClass="tailoring-popup-card">
+
+                            <children>
+
+                                <Label text="Work Notes"
+                                       styleClass="tailoring-popup-section-title"/>
+
+                                <TextArea fx:id="workNotesArea"
+                                          promptText="Enter special instructions or tailoring notes..."
+                                          prefRowCount="2"
+                                          wrapText="true"
+                                          styleClass="tailoring-form-textarea"/>
+
+                            </children>
+                        </VBox>
+
+                        <!-- FOOTER BUTTONS -->
+                        <HBox alignment="CENTER_RIGHT"
+                              spacing="12.0">
+
+                            <children>
+
+                                <Button fx:id="cancelTailoringButton"
+                                        text="Cancel"
+                                        onAction="#handleCancel"
+                                        prefWidth="100.0"
+                                        prefHeight="38.0"
+                                        styleClass="tailoring-cancel-button"/>
+
+                                <Button fx:id="saveTailoringButton"
+                                        text="Assign Work"
+                                        onAction="#handleSaveTailoring"
+                                        prefWidth="130.0"
+                                        prefHeight="38.0"
+                                        styleClass="tailoring-save-button"/>
+
+                            </children>
+                        </HBox>
+
+                    </children>
+                </VBox>
+
+            </content>
+        </ScrollPane>
+
+    </children>
+</AnchorPane>

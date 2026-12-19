@@ -1,0 +1,385 @@
+
+/* =====================================
+   SETTINGS MAIN CONTENT
+===================================== */
+
+.settings-main {
+    -fx-background-color: rgba(248, 245, 239, 0.94);
+    -fx-background-radius: 18px;
+    -fx-padding: 15px 22px 12px 22px;
+    -fx-spacing: 8px;
+    -fx-alignment: TOP-LEFT;
+}
+
+/* =====================================
+   HEADER
+===================================== */
+
+.settings-title {
+    -fx-text-fill: #123D32;
+    -fx-font-family: "Arial";
+    -fx-font-size: 25px;
+    -fx-font-weight: bold;
+}
+
+.settings-subtitle {
+    -fx-text-fill: #64766D;
+    -fx-font-family: "Arial";
+    -fx-font-size: 12px;
+}
+
+/* =====================================
+   SETTINGS CARDS
+===================================== */
+
+.settings-card {
+    -fx-background-color: rgba(255, 255, 255, 0.94);
+    -fx-background-radius: 12px;
+    -fx-border-color: #D8C9A8;
+    -fx-border-radius: 12px;
+    -fx-border-width: 1px;
+    -fx-padding: 9px 15px 9px 15px;
+    -fx-spacing: 7px;
+}
+
+.settings-section-title {
+    -fx-text-fill: #123D32;
+    -fx-font-family: "Arial";
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+}
+
+/* =====================================
+   LABELS
+===================================== */
+
+.settings-label {
+    -fx-text-fill: #40584D;
+    -fx-font-family: "Arial";
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+.settings-help {
+    -fx-text-fill: #78867E;
+    -fx-font-family: "Arial";
+    -fx-font-size: 11px;
+}
+
+/* =====================================
+   TEXT FIELDS
+===================================== */
+
+.settings-field {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 7px;
+    -fx-border-color: #D8D0C2;
+    -fx-border-radius: 7px;
+    -fx-border-width: 1px;
+    -fx-padding: 6px 10px;
+    -fx-pref-height: 31px;
+    -fx-font-family: "Arial";
+    -fx-font-size: 12px;
+    -fx-text-fill: #123D32;
+    -fx-prompt-text-fill: #A0A69F;
+}
+
+.settings-field:focused {
+    -fx-border-color: #C6A15B;
+    -fx-border-width: 1.5px;
+}
+
+/* =====================================
+   COMBO BOX
+===================================== */
+
+.settings-combo {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 7px;
+    -fx-border-color: #D8D0C2;
+    -fx-border-radius: 7px;
+    -fx-border-width: 1px;
+    -fx-pref-height: 31px;
+    -fx-font-family: "Arial";
+    -fx-font-size: 12px;
+}
+
+.settings-combo:focused {
+    -fx-border-color: #C6A15B;
+}
+
+.settings-combo .list-cell {
+    -fx-text-fill: #123D32;
+    -fx-font-family: "Arial";
+    -fx-font-size: 12px;
+}
+
+.settings-combo .list-view {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #D8C9A8;
+}
+
+.settings-combo .list-cell:hover {
+    -fx-background-color: #E9E1D3;
+    -fx-text-fill: #123D32;
+}
+
+/* =====================================
+   CHECK BOX
+===================================== */
+
+.settings-card .check-box {
+    -fx-text-fill: #40584D;
+    -fx-font-family: "Arial";
+    -fx-font-size: 12px;
+}
+
+/* =====================================
+   SAVE BUTTON
+===================================== */
+
+.settings-save-button {
+    -fx-background-color: #123D32;
+    -fx-text-fill: #F8F5EF;
+    -fx-font-family: "Arial";
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8px;
+    -fx-padding: 8px 20px;
+    -fx-cursor: hand;
+}
+
+.settings-save-button:hover {
+    -fx-background-color: #1C5948;
+    -fx-text-fill: #C6A15B;
+}
+
+/* =====================================
+   RESET BUTTON
+===================================== */
+
+.settings-reset-button {
+    -fx-background-color: #FFFFFF;
+    -fx-text-fill: #123D32;
+    -fx-font-family: "Arial";
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-border-color: #C6A15B;
+    -fx-border-radius: 8px;
+    -fx-border-width: 1px;
+    -fx-background-radius: 8px;
+    -fx-padding: 8px 20px;
+    -fx-cursor: hand;
+}
+
+.settings-reset-button:hover {
+    -fx-background-color: #F1E8D8;
+}
+
+/* =====================================
+   SIDEBAR
+===================================== */
+
+.sidebar {
+    -fx-background-color: #123D32;
+    -fx-padding: 12px;
+    -fx-spacing: 7px;
+    -fx-alignment: TOP_CENTER;
+}
+
+.sidebar-title {
+    -fx-text-fill: #F8F5EF;
+    -fx-font-family: "Georgia";
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+}
+
+.sidebar-button {
+    -fx-background-color: #1C493D;
+    -fx-text-fill: #F8F5EF;
+    -fx-font-family: "Arial";
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 8px 18px;
+    -fx-background-radius: 10px;
+    -fx-border-color: #356354;
+    -fx-border-radius: 10px;
+    -fx-cursor: hand;
+}
+
+.sidebar-button:hover {
+    -fx-background-color: #285747;
+    -fx-text-fill: #C6A15B;
+    -fx-border-color: #C6A15B;
+}
+
+.sidebar-active {
+    -fx-background-color: #C6A15B;
+    -fx-text-fill: #123D32;
+    -fx-font-family: "Arial";
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 8px 18px;
+    -fx-background-radius: 10px;
+    -fx-cursor: hand;
+}
+
+.logout-button {
+    -fx-background-color: #8B3A3A;
+    -fx-text-fill: #F8F5EF;
+    -fx-font-family: "Arial";
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 8px 18px;
+    -fx-background-radius: 10px;
+    -fx-cursor: hand;
+}
+
+.logout-button:hover {
+    -fx-background-color: #A44747;
+}
+
+
+/* Main Popup */
+.tailoring-popup-root {
+    -fx-background-color: #F8F5EF;
+    -fx-font-family: "Segoe UI";
+}
+
+/* Heading */
+.popup-title {
+    -fx-font-family: "Georgia";
+    -fx-font-size: 27px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #123D32;
+}
+
+.popup-subtitle {
+    -fx-font-size: 14px;
+    -fx-text-fill: #80643B;
+}
+
+/* Form Card */
+.tailor-form-card {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 16px;
+    -fx-border-color: #D8C9A6;
+    -fx-border-radius: 16px;
+    -fx-padding: 18px;
+}
+
+/* Section Heading */
+.section-title {
+    -fx-font-size: 17px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #123D32;
+}
+
+/* Text Fields */
+.settings-text-field {
+    -fx-pref-height: 50px;
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #D8C9A6;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-padding: 0 10px;
+    -fx-font-size: 13px;
+}
+
+.settings-text-field:focused {
+    -fx-border-color: #C6A15B;
+    -fx-border-width: 1.5px;
+}
+
+/* Save Button */
+.settings-save-button {
+    -fx-background-color: #123D32;
+    -fx-text-fill: #F8F5EF;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8px;
+    -fx-padding: 9px 18px;
+    -fx-cursor: hand;
+}
+
+.settings-save-button:hover {
+    -fx-background-color: #1B5747;
+}
+
+/* Clear / Reset Button */
+.settings-reset-button {
+    -fx-background-color: #F8F5EF;
+    -fx-text-fill: #123D32;
+    -fx-border-color: #C6A15B;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-font-size: 13px;
+    -fx-padding: 9px 18px;
+    -fx-cursor: hand;
+}
+
+.settings-reset-button:hover {
+    -fx-background-color: #EFE5D1;
+}
+
+/* Activate Button */
+.activate-button {
+    -fx-background-color: #2F7658;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8px;
+    -fx-padding: 8px 16px;
+    -fx-cursor: hand;
+}
+
+.activate-button:hover {
+    -fx-background-color: #245E46;
+}
+
+/* Table */
+.tailors-table {
+    -fx-background-color: white;
+    -fx-border-color: #D8C9A6;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+}
+
+.tailors-table .column-header-background {
+    -fx-background-color: #123D32;
+    -fx-background-radius: 8px 8px 0 0;
+}
+
+.tailors-table .column-header,
+.tailors-table .filler {
+    -fx-background-color: #123D32;
+    -fx-size: 38px;
+}
+
+.tailors-table .column-header .label {
+    -fx-text-fill: #F8F5EF;
+    -fx-font-weight: bold;
+    -fx-font-size: 12px;
+}
+
+.tailors-table .table-cell {
+    -fx-font-size: 12px;
+    -fx-text-fill: #333333;
+    -fx-padding: 9px 8px;
+}
+
+.tailors-table .table-row-cell:selected {
+    -fx-background-color: #EFE5D1;
+}
+
+.tailors-table .table-row-cell:selected .text {
+    -fx-fill: #123D32;
+}
+
+.tailors-table .placeholder .label {
+    -fx-text-fill: #80643B;
+    -fx-font-size: 13px;
+}
+

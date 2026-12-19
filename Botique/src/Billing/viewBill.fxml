@@ -1,0 +1,250 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.net.URL?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane prefHeight="760.0"
+            prefWidth="850.0"
+            xmlns="http://javafx.com/javafx/23.0.1"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="Billing.BillingController">
+
+    <stylesheets>
+        <URL value="@billing.css"/>
+    </stylesheets>
+
+    <children>
+        <VBox spacing="14.0"
+              styleClass="add-product-main"
+              AnchorPane.topAnchor="0.0"
+              AnchorPane.bottomAnchor="0.0"
+              AnchorPane.leftAnchor="0.0"
+              AnchorPane.rightAnchor="0.0">
+
+            <padding>
+                <Insets top="20.0" right="28.0"
+                        bottom="20.0" left="28.0"/>
+            </padding>
+
+            <children>
+
+                <!-- Header -->
+                <VBox spacing="5.0">
+                    <children>
+                        <Label text="Invoice Details"
+                               styleClass="product-popup-title"/>
+                        <Label text="View invoice and complete payment history"
+                               styleClass="product-popup-subtitle"/>
+                    </children>
+                </VBox>
+
+                <!-- Invoice Information -->
+                <Label text="Invoice Information"
+                       styleClass="product-section-title"/>
+
+                <GridPane hgap="20.0" vgap="10.0"
+                          styleClass="product-form-grid">
+
+                    <columnConstraints>
+                        <ColumnConstraints percentWidth="50.0"/>
+                        <ColumnConstraints percentWidth="50.0"/>
+                    </columnConstraints>
+
+                    <children>
+                        <VBox spacing="5.0"
+                              GridPane.columnIndex="0"
+                              GridPane.rowIndex="0">
+                            <children>
+                                <Label text="Invoice ID"
+                                       styleClass="product-form-label"/>
+                                <Label fx:id="invoiceIdLabel"
+                                       text="--"
+                                       styleClass="product-view-value"/>
+                            </children>
+                        </VBox>
+
+                        <VBox spacing="5.0"
+                              GridPane.columnIndex="1"
+                              GridPane.rowIndex="0">
+                            <children>
+                                <Label text="Order ID"
+                                       styleClass="product-form-label"/>
+                                <Label fx:id="orderIdLabel"
+                                       text="--"
+                                       styleClass="product-view-value"/>
+                            </children>
+                        </VBox>
+
+                        <VBox spacing="5.0"
+                              GridPane.columnIndex="0"
+                              GridPane.rowIndex="1">
+                            <children>
+                                <Label text="Customer Name"
+                                       styleClass="product-form-label"/>
+                                <Label fx:id="customerNameLabel"
+                                       text="--"
+                                       styleClass="product-view-value"/>
+                            </children>
+                        </VBox>
+
+                        <VBox spacing="5.0"
+                              GridPane.columnIndex="1"
+                              GridPane.rowIndex="1">
+                            <children>
+                                <Label text="Invoice Date"
+                                       styleClass="product-form-label"/>
+                                <Label fx:id="invoiceDateLabel"
+                                       text="--"
+                                       styleClass="product-view-value"/>
+                            </children>
+                        </VBox>
+                    </children>
+                </GridPane>
+
+                <!-- Payment Summary -->
+                <Label text="Payment Summary"
+                       styleClass="product-section-title"/>
+
+                <GridPane hgap="20.0" vgap="10.0"
+                          styleClass="product-form-grid">
+
+                    <columnConstraints>
+                        <ColumnConstraints percentWidth="50.0"/>
+                        <ColumnConstraints percentWidth="50.0"/>
+                    </columnConstraints>
+
+                    <children>
+                        <VBox spacing="5.0"
+                              GridPane.columnIndex="0"
+                              GridPane.rowIndex="0">
+                            <children>
+                                <Label text="Total Amount (₹)"
+                                       styleClass="product-form-label"/>
+                                <Label fx:id="totalAmountLabel"
+                                       text="--"
+                                       styleClass="product-view-value"/>
+                            </children>
+                        </VBox>
+
+                        <VBox spacing="5.0"
+                              GridPane.columnIndex="1"
+                              GridPane.rowIndex="0">
+                            <children>
+                                <Label text="Advance Amount (₹)"
+                                       styleClass="product-form-label"/>
+                                <Label fx:id="advanceAmountLabel"
+                                       text="--"
+                                       styleClass="product-view-value"/>
+                            </children>
+                        </VBox>
+
+                        <VBox spacing="5.0"
+                              GridPane.columnIndex="0"
+                              GridPane.rowIndex="1">
+                            <children>
+                                <Label text="Total Amount Paid (₹)"
+                                       styleClass="product-form-label"/>
+                                <Label fx:id="amountPaidLabel"
+                                       text="--"
+                                       styleClass="product-view-value"/>
+                            </children>
+                        </VBox>
+
+                        <VBox spacing="5.0"
+                              GridPane.columnIndex="1"
+                              GridPane.rowIndex="1">
+                            <children>
+                                <Label text="Balance Amount (₹)"
+                                       styleClass="product-form-label"/>
+                                <Label fx:id="balanceAmountLabel"
+                                       text="--"
+                                       styleClass="product-view-value"/>
+                            </children>
+                        </VBox>
+
+                        <VBox spacing="5.0"
+                              GridPane.columnIndex="0"
+                              GridPane.rowIndex="2">
+                            <children>
+                                <Label text="Payment Status"
+                                       styleClass="product-form-label"/>
+                                <Label fx:id="paymentStatusLabel"
+                                       text="--"
+                                       styleClass="product-view-value"/>
+                            </children>
+                        </VBox>
+
+                        <VBox spacing="5.0"
+                              GridPane.columnIndex="1"
+                              GridPane.rowIndex="2">
+                            <children>
+                                <Label text="Payment Notes"
+                                       styleClass="product-form-label"/>
+                                <Label fx:id="paymentNotesLabel"
+                                       text="--"
+                                       wrapText="true"
+                                       styleClass="product-view-value"/>
+                            </children>
+                        </VBox>
+                    </children>
+                </GridPane>
+
+                <!-- Payment History -->
+                <Label text="Payment History"
+                       styleClass="product-section-title"/>
+
+                <TableView fx:id="paymentHistoryTable"
+                           prefHeight="190.0"
+                           VBox.vgrow="ALWAYS">
+
+                    <columns>
+                        <TableColumn fx:id="paymentDateColumn"
+                                     text="Payment Date"
+                                     prefWidth="150.0"/>
+
+                        <TableColumn fx:id="paymentAmountColumn"
+                                     text="Amount (₹)"
+                                     prefWidth="145.0"/>
+
+                        <TableColumn fx:id="paymentMethodColumn"
+                                     text="Payment Method"
+                                     prefWidth="160.0"/>
+
+                        <TableColumn fx:id="paymentNotesColumn"
+                                     text="Notes"
+                                     prefWidth="240.0"/>
+                    </columns>
+                </TableView>
+
+                <!-- Footer -->
+                <HBox alignment="CENTER_RIGHT" spacing="12.0">
+                    <children>
+                        <Button fx:id="addPaymentButton"
+                                text="Add Payment"
+                                prefWidth="135.0"
+                                prefHeight="38.0"
+                                onAction="#handleOpenAddPayment"
+                                styleClass="product-save-button"/>
+
+                        <Button fx:id="closeBillButton"
+                                text="Close"
+                                prefWidth="110.0"
+                                prefHeight="38.0"
+                                onAction="#handleCloseBill"
+                                styleClass="product-cancel-button"/>
+                    </children>
+                </HBox>
+
+            </children>
+        </VBox>
+    </children>
+</AnchorPane>

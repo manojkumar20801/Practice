@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox prefHeight="560.0"
+      prefWidth="650.0"
+      minHeight="560.0"
+      minWidth="650.0"
+      maxHeight="560.0"
+      maxWidth="650.0"
+      spacing="10.0"
+      styleClass="add-measurement-main"
+      stylesheets="@measurements.css"
+      xmlns="http://javafx.com/javafx/26"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="Measurements.MeasurementsController">
+
+    <padding>
+        <Insets top="20" right="25" bottom="18" left="25"/>
+    </padding>
+
+    <children>
+
+        <Label text="Measurement Details"
+               styleClass="popup-title"/>
+
+        <Label text="Customer measurement information"
+               styleClass="measurement-subtitle"/>
+
+        <ScrollPane fitToWidth="true"
+                    minHeight="0.0"
+                    hbarPolicy="NEVER"
+                    vbarPolicy="AS_NEEDED"
+                    VBox.vgrow="ALWAYS">
+
+            <content>
+
+                <VBox spacing="12.0">
+
+                    <padding>
+                        <Insets top="8" right="8" bottom="12" left="8"/>
+                    </padding>
+
+                    <Label text="Customer Information"
+                           styleClass="form-label"/>
+
+                    <HBox spacing="10">
+                        <Label text="Customer Name:"
+                               styleClass="form-label"/>
+                        <Label fx:id="customerNameLabel"
+                               text="--"
+                               styleClass="measurement-value"/>
+                    </HBox>
+
+                    <HBox spacing="10">
+                        <Label text="Measurement ID:"
+                               styleClass="form-label"/>
+                        <Label fx:id="measurementIdLabel"
+                               text="--"
+                               styleClass="measurement-value"/>
+                    </HBox>
+
+                    <HBox spacing="10">
+                        <Label text="Measurement Date:"
+                               styleClass="form-label"/>
+                        <Label fx:id="measurementDateLabel"
+                               text="--"
+                               styleClass="measurement-value"/>
+                    </HBox>
+
+                    <Label text="Body Measurements (cm)"
+                           styleClass="form-label"/>
+
+                    <GridPane hgap="18.0" vgap="12.0">
+
+                        <columnConstraints>
+                            <ColumnConstraints percentWidth="50"/>
+                            <ColumnConstraints percentWidth="50"/>
+                        </columnConstraints>
+
+                        <children>
+
+                            <Label text="Bust" GridPane.columnIndex="0" GridPane.rowIndex="0"/>
+                            <Label fx:id="bustValueLabel" text="-- cm" styleClass="measurement-value" GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+
+                            <Label text="Waist" GridPane.columnIndex="0" GridPane.rowIndex="1"/>
+                            <Label fx:id="waistValueLabel" text="-- cm" styleClass="measurement-value" GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+
+                            <Label text="Hip" GridPane.columnIndex="0" GridPane.rowIndex="2"/>
+                            <Label fx:id="hipValueLabel" text="-- cm" styleClass="measurement-value" GridPane.columnIndex="1" GridPane.rowIndex="2"/>
+
+                            <Label text="Shoulder" GridPane.columnIndex="0" GridPane.rowIndex="3"/>
+                            <Label fx:id="shoulderValueLabel" text="-- cm" styleClass="measurement-value" GridPane.columnIndex="1" GridPane.rowIndex="3"/>
+
+                            <Label text="Sleeve" GridPane.columnIndex="0" GridPane.rowIndex="4"/>
+                            <Label fx:id="sleeveValueLabel" text="-- cm" styleClass="measurement-value" GridPane.columnIndex="1" GridPane.rowIndex="4"/>
+
+                            <Label text="Armhole" GridPane.columnIndex="0" GridPane.rowIndex="5"/>
+                            <Label fx:id="armholeValueLabel" text="-- cm" styleClass="measurement-value" GridPane.columnIndex="1" GridPane.rowIndex="5"/>
+
+                            <Label text="Neck" GridPane.columnIndex="0" GridPane.rowIndex="6"/>
+                            <Label fx:id="neckValueLabel" text="-- cm" styleClass="measurement-value" GridPane.columnIndex="1" GridPane.rowIndex="6"/>
+
+                            <Label text="Length" GridPane.columnIndex="0" GridPane.rowIndex="7"/>
+                            <Label fx:id="lengthValueLabel" text="-- cm" styleClass="measurement-value" GridPane.columnIndex="1" GridPane.rowIndex="7"/>
+
+                        </children>
+
+                        <rowConstraints>
+                            <RowConstraints/>
+                            <RowConstraints/>
+                            <RowConstraints/>
+                            <RowConstraints/>
+                            <RowConstraints/>
+                            <RowConstraints/>
+                            <RowConstraints/>
+                            <RowConstraints/>
+                        </rowConstraints>
+
+                    </GridPane>
+
+                    <Label text="Additional Notes"
+                           styleClass="form-label"/>
+
+                    <Label fx:id="notesValueLabel"
+                           text="No additional notes"
+                           maxWidth="Infinity"
+                           minHeight="50"
+                           wrapText="true"
+                           styleClass="measurement-value"/>
+
+                </VBox>
+
+            </content>
+
+        </ScrollPane>
+
+        <HBox alignment="CENTER_RIGHT">
+            <children>
+                <Button fx:id="closeButton"
+                        text="Close"
+                        onAction="#handleCancel"
+                        prefWidth="120"
+                        prefHeight="38"
+                        styleClass="cancel-button"/>
+            </children>
+        </HBox>
+
+    </children>
+
+</VBox>
