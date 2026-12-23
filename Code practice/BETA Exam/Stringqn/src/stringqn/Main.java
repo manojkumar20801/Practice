@@ -2,20 +2,13 @@
 package stringqn;
 
 import java.util.Scanner;
-
-
 public class Main {
-    
     char getLastChar(String str)
     {
         char a=str.charAt(str.length()-1);
         System.out.println(a);
-        return a;
-        
+        return a;    
     }
-    
-   
-
     public static void main(String[] args) 
     {
         Scanner s=new Scanner(System.in);
@@ -25,5 +18,4 @@ public class Main {
         m.getLastChar(S);
         
     }
-    
 }

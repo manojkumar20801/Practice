@@ -16,14 +16,15 @@ public class Main {
                  {
                  return "Constant";
                  }
-         else if(ch<=0 || ch>=9)
+         else if(ch>=0 && ch<=9)
                  {
                  return "Digit";
                  }
          else
-                 {
-                 return "Special character";
-                 }
+         {
+             return "Special character";
+         }
+                
      }
 
     public static void main(String[] args)
